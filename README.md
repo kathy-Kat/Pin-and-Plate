@@ -2,6 +2,10 @@
 
 A playful, responsive Gauteng restaurant and personal adventure bucket-list website.
 
+### Preview
+<img width="1255" height="833" alt="image" src="https://github.com/user-attachments/assets/1c00d09d-156e-43f6-b8f7-279e57669df5" />
+<br>
+
 ## Pages
 - `index.html` — homepage and featured discoveries
 - `restaurants.html` — Gauteng restaurant directory, filters, Hidden Gems and add-place form
