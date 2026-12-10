@@ -1,38 +1,39 @@
 /* Colour themes for the visitor picker in the footer.
-   No data-skin on <html> = the Original colours (style.css).
+   Tropical Punch is the default: it applies when no theme is picked (no data-skin on <html>).
+   data-skin="original" = the Original colours from style.css.
    To change a theme's colours, edit its --variables line. */
-html[data-skin="tropical-punch"]{--bg:#fffdf6;--head:#04566e;--ink:#0f2f3a;--hot:#ff2e7e;--alt:#00b8a9;--sun:#ffd23f;--h1:#ffe36e;--h2:#ff9ec4;--h3:#7ee0d6;--hill1:#3fd1b8;--hill2:#008f86;--p1:#ffc2da;--p2:#c9f2ec;--p3:#fff0a3;--p4:#b6f0d8;--p5:#ffd0b8;--p6:#bfe6ff;--c1:#ff8fbb;--c2:#6fe0d2;--soft:#ffe0ec;--alt-soft:#d4f5ef}
-html[data-skin="tropical-punch"] body{background:var(--bg)}
-html[data-skin="tropical-punch"] .site-header,html[data-skin="tropical-punch"] .main-nav{background:var(--head)}
-html[data-skin="tropical-punch"] .main-nav a:hover,html[data-skin="tropical-punch"] .main-nav a.active{background:var(--sun);color:var(--head)}
-html[data-skin="tropical-punch"] .brand-pin{background:var(--hot)}
-html[data-skin="tropical-punch"] .hero{background:linear-gradient(115deg,var(--h1),var(--h2) 55%,var(--h3))}
-html[data-skin="tropical-punch"] .hero h1{color:var(--ink)}.hero h1 span,.section-heading h2 span{color:var(--hot)}.hero h1 b{color:var(--sun)}
-html[data-skin="tropical-punch"] .sun{background:var(--sun);box-shadow:0 0 0 18px color-mix(in srgb,var(--sun) 30%,transparent)}
-html[data-skin="tropical-punch"] .hill-back{background:var(--hill1)}.hill-front{background:var(--hill2)}
-html[data-skin="tropical-punch"] .hero-sticker{background:var(--sun);box-shadow:4px 6px 0 var(--hot);color:var(--ink)}
-html[data-skin="tropical-punch"] .eyebrow,html[data-skin="tropical-punch"] .text-link{color:var(--hot)}
-html[data-skin="tropical-punch"] .search-bar button,html[data-skin="tropical-punch"] .button-pink,html[data-skin="tropical-punch"] .add-heart{background:var(--hot);color:#fff}
-html[data-skin="tropical-punch"] .search-bar{box-shadow:0 8px 25px color-mix(in srgb,var(--hot) 25%,transparent)}
-html[data-skin="tropical-punch"] .button-dark{background:var(--head)}.button-light{color:var(--head)}
-html[data-skin="tropical-punch"] .pink{background:var(--p1)}.lilac{background:var(--p2)}.yellow{background:var(--p3)}.mint{background:var(--p4)}.peach{background:var(--p5)}.blue{background:var(--p6)}
-html[data-skin="tropical-punch"] .category-pill span{color:var(--ink)}
-html[data-skin="tropical-punch"] .card-photo{background:linear-gradient(135deg,var(--c1),var(--c2))}
-html[data-skin="tropical-punch"] .card-badge{background:var(--sun);color:var(--ink)}
-html[data-skin="tropical-punch"] .restaurant-card{border-color:transparent;border-top:5px solid var(--hot)}
-html[data-skin="tropical-punch"] .restaurant-card:nth-child(3n+2){border-top-color:var(--alt)}.restaurant-card:nth-child(3n){border-top-color:var(--sun)}
-html[data-skin="tropical-punch"] .small-link{color:var(--head)}
-html[data-skin="tropical-punch"] .checklist-card{background:var(--soft)}.sticker-heart{color:var(--hot)}
-html[data-skin="tropical-punch"] .progress-line{background:color-mix(in srgb,var(--hot) 22%,#fff)}.progress-line span{background:linear-gradient(90deg,var(--hot),var(--sun))}
-html[data-skin="tropical-punch"] .check-row input,html[data-skin="tropical-punch"] .bucket-item input{accent-color:var(--hot)}
-html[data-skin="tropical-punch"] .map-teaser{background:var(--alt-soft)}.map-doodle{background:color-mix(in srgb,var(--alt) 35%,#fff)}
-html[data-skin="tropical-punch"] .collection-banner{background:linear-gradient(110deg,var(--hot),var(--alt));color:#fff}.collection-banner p,.collection-banner .eyebrow{color:#fff}
-html[data-skin="tropical-punch"] .bucket-summary strong{color:var(--hot)}
-html[data-skin="tropical-punch"] .add-destination-panel{background:var(--alt-soft)}.journal-compose{background:var(--soft)}
-html[data-skin="tropical-punch"] .field:focus{border-color:var(--hot);box-shadow:0 0 0 3px color-mix(in srgb,var(--hot) 20%,transparent)}
-html[data-skin="tropical-punch"] .site-footer strong{color:var(--head)}
-html[data-skin="tropical-punch"] .toast{background:var(--head)}
-html[data-skin="tropical-punch"] .card-delete,html[data-skin="tropical-punch"] .journal-delete,html[data-skin="tropical-punch"] .icon-button{color:var(--hot)}
+:is(html:not([data-skin]),html[data-skin="tropical-punch"]){--bg:#fffdf6;--head:#04566e;--ink:#0f2f3a;--hot:#ff2e7e;--alt:#00b8a9;--sun:#ffd23f;--h1:#ffe36e;--h2:#ff9ec4;--h3:#7ee0d6;--hill1:#3fd1b8;--hill2:#008f86;--p1:#ffc2da;--p2:#c9f2ec;--p3:#fff0a3;--p4:#b6f0d8;--p5:#ffd0b8;--p6:#bfe6ff;--c1:#ff8fbb;--c2:#6fe0d2;--soft:#ffe0ec;--alt-soft:#d4f5ef}
+:is(html:not([data-skin]),html[data-skin="tropical-punch"]) body{background:var(--bg)}
+:is(html:not([data-skin]),html[data-skin="tropical-punch"]) .site-header,:is(html:not([data-skin]),html[data-skin="tropical-punch"]) .main-nav{background:var(--head)}
+:is(html:not([data-skin]),html[data-skin="tropical-punch"]) .main-nav a:hover,:is(html:not([data-skin]),html[data-skin="tropical-punch"]) .main-nav a.active{background:var(--sun);color:var(--head)}
+:is(html:not([data-skin]),html[data-skin="tropical-punch"]) .brand-pin{background:var(--hot)}
+:is(html:not([data-skin]),html[data-skin="tropical-punch"]) .hero{background:linear-gradient(115deg,var(--h1),var(--h2) 55%,var(--h3))}
+:is(html:not([data-skin]),html[data-skin="tropical-punch"]) .hero h1{color:var(--ink)}.hero h1 span,.section-heading h2 span{color:var(--hot)}.hero h1 b{color:var(--sun)}
+:is(html:not([data-skin]),html[data-skin="tropical-punch"]) .sun{background:var(--sun);box-shadow:0 0 0 18px color-mix(in srgb,var(--sun) 30%,transparent)}
+:is(html:not([data-skin]),html[data-skin="tropical-punch"]) .hill-back{background:var(--hill1)}.hill-front{background:var(--hill2)}
+:is(html:not([data-skin]),html[data-skin="tropical-punch"]) .hero-sticker{background:var(--sun);box-shadow:4px 6px 0 var(--hot);color:var(--ink)}
+:is(html:not([data-skin]),html[data-skin="tropical-punch"]) .eyebrow,:is(html:not([data-skin]),html[data-skin="tropical-punch"]) .text-link{color:var(--hot)}
+:is(html:not([data-skin]),html[data-skin="tropical-punch"]) .search-bar button,:is(html:not([data-skin]),html[data-skin="tropical-punch"]) .button-pink,:is(html:not([data-skin]),html[data-skin="tropical-punch"]) .add-heart{background:var(--hot);color:#fff}
+:is(html:not([data-skin]),html[data-skin="tropical-punch"]) .search-bar{box-shadow:0 8px 25px color-mix(in srgb,var(--hot) 25%,transparent)}
+:is(html:not([data-skin]),html[data-skin="tropical-punch"]) .button-dark{background:var(--head)}.button-light{color:var(--head)}
+:is(html:not([data-skin]),html[data-skin="tropical-punch"]) .pink{background:var(--p1)}.lilac{background:var(--p2)}.yellow{background:var(--p3)}.mint{background:var(--p4)}.peach{background:var(--p5)}.blue{background:var(--p6)}
+:is(html:not([data-skin]),html[data-skin="tropical-punch"]) .category-pill span{color:var(--ink)}
+:is(html:not([data-skin]),html[data-skin="tropical-punch"]) .card-photo{background:linear-gradient(135deg,var(--c1),var(--c2))}
+:is(html:not([data-skin]),html[data-skin="tropical-punch"]) .card-badge{background:var(--sun);color:var(--ink)}
+:is(html:not([data-skin]),html[data-skin="tropical-punch"]) .restaurant-card{border-color:transparent;border-top:5px solid var(--hot)}
+:is(html:not([data-skin]),html[data-skin="tropical-punch"]) .restaurant-card:nth-child(3n+2){border-top-color:var(--alt)}.restaurant-card:nth-child(3n){border-top-color:var(--sun)}
+:is(html:not([data-skin]),html[data-skin="tropical-punch"]) .small-link{color:var(--head)}
+:is(html:not([data-skin]),html[data-skin="tropical-punch"]) .checklist-card{background:var(--soft)}.sticker-heart{color:var(--hot)}
+:is(html:not([data-skin]),html[data-skin="tropical-punch"]) .progress-line{background:color-mix(in srgb,var(--hot) 22%,#fff)}.progress-line span{background:linear-gradient(90deg,var(--hot),var(--sun))}
+:is(html:not([data-skin]),html[data-skin="tropical-punch"]) .check-row input,:is(html:not([data-skin]),html[data-skin="tropical-punch"]) .bucket-item input{accent-color:var(--hot)}
+:is(html:not([data-skin]),html[data-skin="tropical-punch"]) .map-teaser{background:var(--alt-soft)}.map-doodle{background:color-mix(in srgb,var(--alt) 35%,#fff)}
+:is(html:not([data-skin]),html[data-skin="tropical-punch"]) .collection-banner{background:linear-gradient(110deg,var(--hot),var(--alt));color:#fff}.collection-banner p,.collection-banner .eyebrow{color:#fff}
+:is(html:not([data-skin]),html[data-skin="tropical-punch"]) .bucket-summary strong{color:var(--hot)}
+:is(html:not([data-skin]),html[data-skin="tropical-punch"]) .add-destination-panel{background:var(--alt-soft)}.journal-compose{background:var(--soft)}
+:is(html:not([data-skin]),html[data-skin="tropical-punch"]) .field:focus{border-color:var(--hot);box-shadow:0 0 0 3px color-mix(in srgb,var(--hot) 20%,transparent)}
+:is(html:not([data-skin]),html[data-skin="tropical-punch"]) .site-footer strong{color:var(--head)}
+:is(html:not([data-skin]),html[data-skin="tropical-punch"]) .toast{background:var(--head)}
+:is(html:not([data-skin]),html[data-skin="tropical-punch"]) .card-delete,:is(html:not([data-skin]),html[data-skin="tropical-punch"]) .journal-delete,:is(html:not([data-skin]),html[data-skin="tropical-punch"]) .icon-button{color:var(--hot)}
 html[data-skin="sunset-citrus"]{--bg:#fff9f3;--head:#3b1650;--ink:#2a1238;--hot:#ff4f5a;--alt:#ff9a1f;--sun:#ffd447;--h1:#ffe1b0;--h2:#ffb199;--h3:#f7a3c8;--hill1:#ff9a6b;--hill2:#c9375a;--p1:#ffcfd2;--p2:#ead4ff;--p3:#ffeaa6;--p4:#ffe0bd;--p5:#ffc8b3;--p6:#ffd6ec;--c1:#ff8a7a;--c2:#ffc46b;--soft:#ffe4d6;--alt-soft:#ffecd1}
 html[data-skin="sunset-citrus"] body{background:var(--bg)}
 html[data-skin="sunset-citrus"] .site-header,html[data-skin="sunset-citrus"] .main-nav{background:var(--head)}
