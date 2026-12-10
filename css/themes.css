@@ -1,0 +1,101 @@
+/* Colour themes for the visitor picker in the footer.
+   No data-skin on <html> = the Original colours (style.css).
+   To change a theme's colours, edit its --variables line. */
+html[data-skin="tropical-punch"]{--bg:#fffdf6;--head:#04566e;--ink:#0f2f3a;--hot:#ff2e7e;--alt:#00b8a9;--sun:#ffd23f;--h1:#ffe36e;--h2:#ff9ec4;--h3:#7ee0d6;--hill1:#3fd1b8;--hill2:#008f86;--p1:#ffc2da;--p2:#c9f2ec;--p3:#fff0a3;--p4:#b6f0d8;--p5:#ffd0b8;--p6:#bfe6ff;--c1:#ff8fbb;--c2:#6fe0d2;--soft:#ffe0ec;--alt-soft:#d4f5ef}
+html[data-skin="tropical-punch"] body{background:var(--bg)}
+html[data-skin="tropical-punch"] .site-header,html[data-skin="tropical-punch"] .main-nav{background:var(--head)}
+html[data-skin="tropical-punch"] .main-nav a:hover,html[data-skin="tropical-punch"] .main-nav a.active{background:var(--sun);color:var(--head)}
+html[data-skin="tropical-punch"] .brand-pin{background:var(--hot)}
+html[data-skin="tropical-punch"] .hero{background:linear-gradient(115deg,var(--h1),var(--h2) 55%,var(--h3))}
+html[data-skin="tropical-punch"] .hero h1{color:var(--ink)}.hero h1 span,.section-heading h2 span{color:var(--hot)}.hero h1 b{color:var(--sun)}
+html[data-skin="tropical-punch"] .sun{background:var(--sun);box-shadow:0 0 0 18px color-mix(in srgb,var(--sun) 30%,transparent)}
+html[data-skin="tropical-punch"] .hill-back{background:var(--hill1)}.hill-front{background:var(--hill2)}
+html[data-skin="tropical-punch"] .hero-sticker{background:var(--sun);box-shadow:4px 6px 0 var(--hot);color:var(--ink)}
+html[data-skin="tropical-punch"] .eyebrow,html[data-skin="tropical-punch"] .text-link{color:var(--hot)}
+html[data-skin="tropical-punch"] .search-bar button,html[data-skin="tropical-punch"] .button-pink,html[data-skin="tropical-punch"] .add-heart{background:var(--hot);color:#fff}
+html[data-skin="tropical-punch"] .search-bar{box-shadow:0 8px 25px color-mix(in srgb,var(--hot) 25%,transparent)}
+html[data-skin="tropical-punch"] .button-dark{background:var(--head)}.button-light{color:var(--head)}
+html[data-skin="tropical-punch"] .pink{background:var(--p1)}.lilac{background:var(--p2)}.yellow{background:var(--p3)}.mint{background:var(--p4)}.peach{background:var(--p5)}.blue{background:var(--p6)}
+html[data-skin="tropical-punch"] .category-pill span{color:var(--ink)}
+html[data-skin="tropical-punch"] .card-photo{background:linear-gradient(135deg,var(--c1),var(--c2))}
+html[data-skin="tropical-punch"] .card-badge{background:var(--sun);color:var(--ink)}
+html[data-skin="tropical-punch"] .restaurant-card{border-color:transparent;border-top:5px solid var(--hot)}
+html[data-skin="tropical-punch"] .restaurant-card:nth-child(3n+2){border-top-color:var(--alt)}.restaurant-card:nth-child(3n){border-top-color:var(--sun)}
+html[data-skin="tropical-punch"] .small-link{color:var(--head)}
+html[data-skin="tropical-punch"] .checklist-card{background:var(--soft)}.sticker-heart{color:var(--hot)}
+html[data-skin="tropical-punch"] .progress-line{background:color-mix(in srgb,var(--hot) 22%,#fff)}.progress-line span{background:linear-gradient(90deg,var(--hot),var(--sun))}
+html[data-skin="tropical-punch"] .check-row input,html[data-skin="tropical-punch"] .bucket-item input{accent-color:var(--hot)}
+html[data-skin="tropical-punch"] .map-teaser{background:var(--alt-soft)}.map-doodle{background:color-mix(in srgb,var(--alt) 35%,#fff)}
+html[data-skin="tropical-punch"] .collection-banner{background:linear-gradient(110deg,var(--hot),var(--alt));color:#fff}.collection-banner p,.collection-banner .eyebrow{color:#fff}
+html[data-skin="tropical-punch"] .bucket-summary strong{color:var(--hot)}
+html[data-skin="tropical-punch"] .add-destination-panel{background:var(--alt-soft)}.journal-compose{background:var(--soft)}
+html[data-skin="tropical-punch"] .field:focus{border-color:var(--hot);box-shadow:0 0 0 3px color-mix(in srgb,var(--hot) 20%,transparent)}
+html[data-skin="tropical-punch"] .site-footer strong{color:var(--head)}
+html[data-skin="tropical-punch"] .toast{background:var(--head)}
+html[data-skin="tropical-punch"] .card-delete,html[data-skin="tropical-punch"] .journal-delete,html[data-skin="tropical-punch"] .icon-button{color:var(--hot)}
+html[data-skin="sunset-citrus"]{--bg:#fff9f3;--head:#3b1650;--ink:#2a1238;--hot:#ff4f5a;--alt:#ff9a1f;--sun:#ffd447;--h1:#ffe1b0;--h2:#ffb199;--h3:#f7a3c8;--hill1:#ff9a6b;--hill2:#c9375a;--p1:#ffcfd2;--p2:#ead4ff;--p3:#ffeaa6;--p4:#ffe0bd;--p5:#ffc8b3;--p6:#ffd6ec;--c1:#ff8a7a;--c2:#ffc46b;--soft:#ffe4d6;--alt-soft:#ffecd1}
+html[data-skin="sunset-citrus"] body{background:var(--bg)}
+html[data-skin="sunset-citrus"] .site-header,html[data-skin="sunset-citrus"] .main-nav{background:var(--head)}
+html[data-skin="sunset-citrus"] .main-nav a:hover,html[data-skin="sunset-citrus"] .main-nav a.active{background:var(--sun);color:var(--head)}
+html[data-skin="sunset-citrus"] .brand-pin{background:var(--hot)}
+html[data-skin="sunset-citrus"] .hero{background:linear-gradient(115deg,var(--h1),var(--h2) 55%,var(--h3))}
+html[data-skin="sunset-citrus"] .hero h1{color:var(--ink)}.hero h1 span,.section-heading h2 span{color:var(--hot)}.hero h1 b{color:var(--sun)}
+html[data-skin="sunset-citrus"] .sun{background:var(--sun);box-shadow:0 0 0 18px color-mix(in srgb,var(--sun) 30%,transparent)}
+html[data-skin="sunset-citrus"] .hill-back{background:var(--hill1)}.hill-front{background:var(--hill2)}
+html[data-skin="sunset-citrus"] .hero-sticker{background:var(--sun);box-shadow:4px 6px 0 var(--hot);color:var(--ink)}
+html[data-skin="sunset-citrus"] .eyebrow,html[data-skin="sunset-citrus"] .text-link{color:var(--hot)}
+html[data-skin="sunset-citrus"] .search-bar button,html[data-skin="sunset-citrus"] .button-pink,html[data-skin="sunset-citrus"] .add-heart{background:var(--hot);color:#fff}
+html[data-skin="sunset-citrus"] .search-bar{box-shadow:0 8px 25px color-mix(in srgb,var(--hot) 25%,transparent)}
+html[data-skin="sunset-citrus"] .button-dark{background:var(--head)}.button-light{color:var(--head)}
+html[data-skin="sunset-citrus"] .pink{background:var(--p1)}.lilac{background:var(--p2)}.yellow{background:var(--p3)}.mint{background:var(--p4)}.peach{background:var(--p5)}.blue{background:var(--p6)}
+html[data-skin="sunset-citrus"] .category-pill span{color:var(--ink)}
+html[data-skin="sunset-citrus"] .card-photo{background:linear-gradient(135deg,var(--c1),var(--c2))}
+html[data-skin="sunset-citrus"] .card-badge{background:var(--sun);color:var(--ink)}
+html[data-skin="sunset-citrus"] .restaurant-card{border-color:transparent;border-top:5px solid var(--hot)}
+html[data-skin="sunset-citrus"] .restaurant-card:nth-child(3n+2){border-top-color:var(--alt)}.restaurant-card:nth-child(3n){border-top-color:var(--sun)}
+html[data-skin="sunset-citrus"] .small-link{color:var(--head)}
+html[data-skin="sunset-citrus"] .checklist-card{background:var(--soft)}.sticker-heart{color:var(--hot)}
+html[data-skin="sunset-citrus"] .progress-line{background:color-mix(in srgb,var(--hot) 22%,#fff)}.progress-line span{background:linear-gradient(90deg,var(--hot),var(--sun))}
+html[data-skin="sunset-citrus"] .check-row input,html[data-skin="sunset-citrus"] .bucket-item input{accent-color:var(--hot)}
+html[data-skin="sunset-citrus"] .map-teaser{background:var(--alt-soft)}.map-doodle{background:color-mix(in srgb,var(--alt) 35%,#fff)}
+html[data-skin="sunset-citrus"] .collection-banner{background:linear-gradient(110deg,var(--hot),var(--alt));color:#fff}.collection-banner p,.collection-banner .eyebrow{color:#fff}
+html[data-skin="sunset-citrus"] .bucket-summary strong{color:var(--hot)}
+html[data-skin="sunset-citrus"] .add-destination-panel{background:var(--alt-soft)}.journal-compose{background:var(--soft)}
+html[data-skin="sunset-citrus"] .field:focus{border-color:var(--hot);box-shadow:0 0 0 3px color-mix(in srgb,var(--hot) 20%,transparent)}
+html[data-skin="sunset-citrus"] .site-footer strong{color:var(--head)}
+html[data-skin="sunset-citrus"] .toast{background:var(--head)}
+html[data-skin="sunset-citrus"] .card-delete,html[data-skin="sunset-citrus"] .journal-delete,html[data-skin="sunset-citrus"] .icon-button{color:var(--hot)}
+html[data-skin="violet-lemon"]{--bg:#f8f6ff;--head:#2b1470;--ink:#17122b;--hot:#5b2cff;--alt:#ff5fa2;--sun:#ffd23f;--h1:#efe7ff;--h2:#ffd9ec;--h3:#fff3b3;--hill1:#b9a4ff;--hill2:#5b2cff;--p1:#e4dbff;--p2:#ffd8ea;--p3:#fff0a6;--p4:#d7f7e6;--p5:#ffd9cc;--p6:#d6e6ff;--c1:#9d82ff;--c2:#ff9ccb;--soft:#ece5ff;--alt-soft:#fff3c4}
+html[data-skin="violet-lemon"] body{background:var(--bg)}
+html[data-skin="violet-lemon"] .site-header,html[data-skin="violet-lemon"] .main-nav{background:var(--head)}
+html[data-skin="violet-lemon"] .main-nav a:hover,html[data-skin="violet-lemon"] .main-nav a.active{background:var(--sun);color:var(--head)}
+html[data-skin="violet-lemon"] .brand-pin{background:var(--hot)}
+html[data-skin="violet-lemon"] .hero{background:linear-gradient(115deg,var(--h1),var(--h2) 55%,var(--h3))}
+html[data-skin="violet-lemon"] .hero h1{color:var(--ink)}.hero h1 span,.section-heading h2 span{color:var(--hot)}.hero h1 b{color:var(--sun)}
+html[data-skin="violet-lemon"] .sun{background:var(--sun);box-shadow:0 0 0 18px color-mix(in srgb,var(--sun) 30%,transparent)}
+html[data-skin="violet-lemon"] .hill-back{background:var(--hill1)}.hill-front{background:var(--hill2)}
+html[data-skin="violet-lemon"] .hero-sticker{background:var(--sun);box-shadow:4px 6px 0 var(--hot);color:var(--ink)}
+html[data-skin="violet-lemon"] .eyebrow,html[data-skin="violet-lemon"] .text-link{color:var(--hot)}
+html[data-skin="violet-lemon"] .search-bar button,html[data-skin="violet-lemon"] .button-pink,html[data-skin="violet-lemon"] .add-heart{background:var(--hot);color:#fff}
+html[data-skin="violet-lemon"] .search-bar{box-shadow:0 8px 25px color-mix(in srgb,var(--hot) 25%,transparent)}
+html[data-skin="violet-lemon"] .button-dark{background:var(--head)}.button-light{color:var(--head)}
+html[data-skin="violet-lemon"] .pink{background:var(--p1)}.lilac{background:var(--p2)}.yellow{background:var(--p3)}.mint{background:var(--p4)}.peach{background:var(--p5)}.blue{background:var(--p6)}
+html[data-skin="violet-lemon"] .category-pill span{color:var(--ink)}
+html[data-skin="violet-lemon"] .card-photo{background:linear-gradient(135deg,var(--c1),var(--c2))}
+html[data-skin="violet-lemon"] .card-badge{background:var(--sun);color:var(--ink)}
+html[data-skin="violet-lemon"] .restaurant-card{border-color:transparent;border-top:5px solid var(--hot)}
+html[data-skin="violet-lemon"] .restaurant-card:nth-child(3n+2){border-top-color:var(--alt)}.restaurant-card:nth-child(3n){border-top-color:var(--sun)}
+html[data-skin="violet-lemon"] .small-link{color:var(--head)}
+html[data-skin="violet-lemon"] .checklist-card{background:var(--soft)}.sticker-heart{color:var(--hot)}
+html[data-skin="violet-lemon"] .progress-line{background:color-mix(in srgb,var(--hot) 22%,#fff)}.progress-line span{background:linear-gradient(90deg,var(--hot),var(--sun))}
+html[data-skin="violet-lemon"] .check-row input,html[data-skin="violet-lemon"] .bucket-item input{accent-color:var(--hot)}
+html[data-skin="violet-lemon"] .map-teaser{background:var(--alt-soft)}.map-doodle{background:color-mix(in srgb,var(--alt) 35%,#fff)}
+html[data-skin="violet-lemon"] .collection-banner{background:linear-gradient(110deg,var(--hot),var(--alt));color:#fff}.collection-banner p,.collection-banner .eyebrow{color:#fff}
+html[data-skin="violet-lemon"] .bucket-summary strong{color:var(--hot)}
+html[data-skin="violet-lemon"] .add-destination-panel{background:var(--alt-soft)}.journal-compose{background:var(--soft)}
+html[data-skin="violet-lemon"] .field:focus{border-color:var(--hot);box-shadow:0 0 0 3px color-mix(in srgb,var(--hot) 20%,transparent)}
+html[data-skin="violet-lemon"] .site-footer strong{color:var(--head)}
+html[data-skin="violet-lemon"] .toast{background:var(--head)}
+html[data-skin="violet-lemon"] .card-delete,html[data-skin="violet-lemon"] .journal-delete,html[data-skin="violet-lemon"] .icon-button{color:var(--hot)}
+.theme-picker{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-top:10px}.theme-picker>span{font-size:.78rem;font-weight:800;color:#807778;margin-right:2px}.theme-dot{width:34px;height:34px;padding:0;border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 1px #0000001f;cursor:pointer;transition:transform .15s}.theme-dot:hover{transform:scale(1.1)}.theme-dot[aria-pressed=true]{box-shadow:0 0 0 2px var(--ink,#203b3a)}.theme-dot:focus-visible{outline:3px solid #ffd23f;outline-offset:2px}
+@media(prefers-reduced-motion:reduce){.theme-dot{transition:none}}
