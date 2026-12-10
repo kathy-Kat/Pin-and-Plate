@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Pin &amp; Plate — discover restaurants and hidden gems around Gauteng, build your bucket list and save your memories.">
+  <link rel="icon" href="assets/images/pin-logo.svg" type="image/svg+xml"><title>Discover places | Pin &amp; Plate</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/themes.css">
+  <script>try{var t=localStorage.getItem("tpp_theme");if(t)document.documentElement.dataset.skin=t}catch(e){}</script>
+</head>
+<body data-page="restaurants">
+  <div id="site-header"></div>
+  <main class="page-shell">
+
+<section class="page-intro"><span class="eyebrow">THE GAUTENG FOODIE GUIDE</span><h1>Find your next favourite 🍓</h1><p>Cute cafés, rooftop views, hidden gems and memorable meals around Gauteng.</p></section>
+<section class="toolbar"><div class="filter-row"><input id="restaurant-search" class="field" aria-label="Search" placeholder="Search by name, cuisine or area..."><select id="area-filter" class="field" aria-label="Area"><option value="">All Gauteng areas</option></select><select id="category-filter" class="field" aria-label="Collection"><option value="">All collections</option><option>Hidden Gems</option><option>Rooftop Dining</option><option>Fine Dining</option><option>Café & Brunch</option><option>Outdoor Dining</option><option>Unique Experiences</option><option>Casual Dining</option></select></div><button class="button button-pink" id="open-add-form">＋ Add a place</button></section>
+<section class="collection-banner"><div><span class="eyebrow">THE SPECIAL COLLECTION</span><h2>💎 Hidden Gems</h2><p>Little discoveries, lovely settings and places worth adding to your list.</p></div><a class="button button-light" href="restaurants.html?category=Hidden%20Gems">Explore gems →</a></section>
+<div class="section-heading"><h2 id="restaurant-results-title">Gauteng restaurant guide</h2><span class="muted small" id="restaurant-count"></span></div>
+<div id="restaurant-grid" class="restaurant-grid restaurant-grid-wide"></div>
+<div class="modal-backdrop" id="add-modal" hidden><div class="modal"><button class="modal-close" id="close-add-form" aria-label="Close">×</button><span class="eyebrow">ADD A NEW DISCOVERY</span><h2>Found somewhere lovely?</h2><form id="add-restaurant-form" class="stack-form">
+<label>Place name<input name="name" required class="field" placeholder="e.g. A little café"></label>
+<label>Address or Google Maps link<input name="address" required class="field" placeholder="Street, suburb, city or Maps link"></label>
+<label>Area<input name="area" class="field" placeholder="e.g. Rosebank"></label>
+<label>Collection<select name="category" class="field"><option>Hidden Gems</option><option>Rooftop Dining</option><option>Fine Dining</option><option>Café & Brunch</option><option>Outdoor Dining</option><option>Unique Experiences</option><option>Casual Dining</option></select></label>
+<label>Why do you want to go?<textarea name="description" class="field" rows="3" placeholder="Add a note..."></textarea></label>
+<button class="button button-pink button-full">Save to my places ♡</button></form></div></div>
+
+  </main>
+  <div id="site-footer"></div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

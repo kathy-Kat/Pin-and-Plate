@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Pin &amp; Plate — discover restaurants and hidden gems around Gauteng, build your bucket list and save your memories.">
+  <link rel="icon" href="assets/images/pin-logo.svg" type="image/svg+xml"><title>My bucket list | Pin &amp; Plate</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/themes.css">
+  <script>try{var t=localStorage.getItem("tpp_theme");if(t)document.documentElement.dataset.skin=t}catch(e){}</script>
+</head>
+<body data-page="bucket-list">
+  <div id="site-header"></div>
+  <main class="page-shell">
+
+<section class="page-intro"><span class="eyebrow">A LITTLE LIST OF BIG PLANS</span><h1>My bucket list ✨</h1><p>All the places you want to experience, one little tick at a time.</p></section>
+<div class="bucket-summary"><div><strong id="bucket-total">0</strong><span>Saved places</span></div><div><strong id="bucket-done">0</strong><span>Completed</span></div><div><strong id="bucket-percent">0%</strong><span>Adventures complete</span></div></div>
+<div class="progress-line progress-large"><span id="bucket-progress"></span></div>
+<div class="toolbar"><div class="filter-row"><select id="bucket-filter" class="field"><option value="all">Everything</option><option value="todo">Still to visit</option><option value="done">Completed</option></select></div><a class="button button-pink" href="restaurants.html">Discover places ＋</a></div>
+<div id="bucket-list-items" class="bucket-list-items"></div>
+<section class="add-destination-panel"><span class="eyebrow">YOUR LIST, YOUR RULES</span><h2>Add a destination</h2><p>It can be a restaurant, a picnic spot, a weekend away or anywhere you dream of visiting.</p><form id="add-destination-form" class="inline-form"><input class="field" name="name" required placeholder="Where do you want to go?"><input class="field" name="area" placeholder="Town or area"><button class="button button-dark">＋ Add to list</button></form></section>
+
+  </main>
+  <div id="site-footer"></div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
