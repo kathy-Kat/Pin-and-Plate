@@ -190,10 +190,9 @@ export const starterRestaurants = [
     "cuisine": "Sushi, tapas & grill",
     "description": "A garden-inspired rooftop restaurant and cocktail bar.",
     "emoji": "🌺",
-    "hidden": true
-  }
-];
-
+        "hidden": true
+  },
+  
   // ---- Catherine's picks (added Dec 2026) ----
   {
     "id": "r13",
@@ -368,3 +367,4 @@ export const starterRestaurants = [
     "emoji": "🎷",
     "hidden": false
   }
+];
