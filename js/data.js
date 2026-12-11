@@ -193,3 +193,178 @@ export const starterRestaurants = [
     "hidden": true
   }
 ];
+
+  // ---- Catherine's picks (added Dec 2026) ----
+  {
+    "id": "r13",
+    "lat": -26.057,
+    "lng": 28.061,
+    "approx": true,
+    "name": "Iris Garden",
+    "area": "Rivonia",
+    "address": "40 Wessel Road, Edenburg, Rivonia, Sandton, South Africa",
+    "category": [
+      "Café & Brunch",
+      "Hidden Gems"
+    ],
+    "cuisine": "Patisserie & tea garden",
+    "description": "A pretty tea garden known for its crêpe cakes, latte art and a rose-covered terrace.",
+    "emoji": "🌸",
+    "hidden": true
+  },
+  {
+    "id": "r14",
+    "lat": -25.999,
+    "lng": 28.075,
+    "approx": true,
+    "name": "Wa Zen Japanese Cuisine",
+    "area": "Kyalami",
+    "address": "Wa Zen Japanese Cuisine, Kyalami, Midrand, South Africa",
+    "category": [
+      "Unique Experiences",
+      "Casual Dining"
+    ],
+    "cuisine": "Japanese: sushi, ramen & teppanyaki",
+    "description": "Modern Japanese cooking, from sushi and poke bowls to ramen and teriyaki.",
+    "emoji": "🍣",
+    "hidden": false
+  },
+  {
+    "id": "r15",
+    "lat": -26.1386,
+    "lng": 28.0178,
+    "approx": true,
+    "name": "Kolonaki Greek Kouzina",
+    "area": "Parkhurst",
+    "address": "18 4th Avenue, corner 9th Street, Parkhurst, Johannesburg, South Africa",
+    "category": [
+      "Outdoor Dining",
+      "Casual Dining"
+    ],
+    "cuisine": "Greek meze",
+    "priceLevel": "RRR",
+    "description": "Greek meze made for sharing, in a white Santorini-style house on the Parkhurst strip.",
+    "emoji": "🫒",
+    "hidden": false
+  },
+  {
+    "id": "r16",
+    "lat": -26.0008,
+    "lng": 27.9965,
+    "approx": true,
+    "name": "Buitengeluk",
+    "area": "Fourways",
+    "address": "Broadacres Lifestyle Centre, corner Valley & Cedar Roads, Fourways, South Africa",
+    "category": [
+      "Outdoor Dining",
+      "Café & Brunch"
+    ],
+    "cuisine": "Farm-style breakfast & lunch",
+    "description": "A Cape Dutch-style venue set in a rose garden, with farm-style breakfasts and lunches.",
+    "emoji": "🌹",
+    "hidden": false
+  },
+  {
+    "id": "r17",
+    "lat": -26.096,
+    "lng": 28.079,
+    "approx": true,
+    "name": "Father Coffee Kramerville",
+    "area": "Kramerville",
+    "address": "19 Dartfield Road, Kramerville, Johannesburg, South Africa",
+    "category": [
+      "Café & Brunch"
+    ],
+    "cuisine": "Specialty coffee & bakery",
+    "description": "A warehouse-sized roastery café with its own glass-walled bakery and serious baristas.",
+    "emoji": "☕",
+    "hidden": false
+  },
+  {
+    "id": "r18",
+    "lat": -26.1395,
+    "lng": 27.9965,
+    "approx": true,
+    "name": "Market Kokoro",
+    "area": "Linden",
+    "address": "Market Kokoro, Linden, Johannesburg, South Africa",
+    "category": [
+      "Unique Experiences",
+      "Hidden Gems"
+    ],
+    "cuisine": "Asian market, ramen & gimbap",
+    "description": "An Asian grocery where you can build your own ramen bowl or grab gimbap and snacks.",
+    "emoji": "🍜",
+    "hidden": true
+  },
+  {
+    "id": "r19",
+    "lat": -26.128,
+    "lng": 28.113,
+    "approx": true,
+    "name": "Schäffler's Under the Trees",
+    "area": "Lyndhurst",
+    "address": "28 Johannesburg Road, Lyndhurst, Johannesburg, South Africa",
+    "category": [
+      "Outdoor Dining",
+      "Hidden Gems"
+    ],
+    "cuisine": "Garden café & pizza bar",
+    "description": "A shady garden café inside a plant nursery, with homemade food, cakes and pizza.",
+    "emoji": "🌳",
+    "hidden": true
+  },
+  // ---- Suggested additions (added Dec 2026) ----
+  {
+    "id": "r20",
+    "lat": -26.1448,
+    "lng": 28.042,
+    "approx": true,
+    "name": "Proud Mary",
+    "area": "Rosebank",
+    "address": "The Bank, 26 Cradock Avenue, Rosebank, Johannesburg, South Africa",
+    "category": [
+      "Café & Brunch",
+      "Fine Dining"
+    ],
+    "cuisine": "All-day eatery & wine bar",
+    "priceLevel": "RR",
+    "description": "A glamorous mid-century-style all-day spot for brunch, small plates and wine.",
+    "emoji": "🍸",
+    "hidden": false
+  },
+  {
+    "id": "r21",
+    "lat": -25.945,
+    "lng": 27.84,
+    "approx": true,
+    "name": "The Cradle Restaurant",
+    "area": "Cradle of Humankind",
+    "address": "R540 Kromdraai Road, Cradle of Humankind, South Africa",
+    "category": [
+      "Outdoor Dining",
+      "Unique Experiences"
+    ],
+    "cuisine": "Bush bistro",
+    "priceLevel": "RR",
+    "description": "A bush-bistro with wide views over the Cradle of Humankind, lovely at sunset.",
+    "emoji": "🌄",
+    "hidden": false
+  },
+  {
+    "id": "r22",
+    "lat": -25.98,
+    "lng": 27.965,
+    "approx": true,
+    "name": "The Marabi Club",
+    "area": "Steyn City",
+    "address": "City Centre, Steyn City, Midrand, South Africa",
+    "category": [
+      "Unique Experiences",
+      "Fine Dining"
+    ],
+    "cuisine": "Dinner & live jazz",
+    "description": "Joburg's much-loved basement jazz club, now reopened at Steyn City, with dinner and live music.",
+    "emoji": "🎷",
+    "hidden": false
+  }
