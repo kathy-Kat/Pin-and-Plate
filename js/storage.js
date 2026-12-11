@@ -9,4 +9,10 @@ export function toggleVisited(id){const a=getVisited(),n=a.includes(id)?a.filter
 // Remove a place from your list (and its "visited" tick).
 export function unsavePlace(id){saveSaved(getSaved().filter(x=>x!==id));saveVisited(getVisited().filter(x=>x!==id))}
 // Delete a place you added yourself, everywhere it appears.
-export function deletePlace(id){saveCustom(getCustom().filter(p=>p.id!==id));unsavePlace(id)}
+export function deletePlace(id){saveCustom(getCustom().filter(p=>p.id!==id));unsavePlace(id);const notes=getPlaceNotes();delete notes[id];savePlaceNotes(notes);const visits=getVisitDetails();delete visits[id];saveVisitDetails(visits)}
+
+// Personal notes and visit details are stored separately so existing saved places remain compatible.
+export const getPlaceNotes=()=>read('tpp_place_notes',{});
+export const savePlaceNotes=v=>write('tpp_place_notes',v);
+export const getVisitDetails=()=>read('tpp_visit_details',{});
+export const saveVisitDetails=v=>write('tpp_visit_details',v);
