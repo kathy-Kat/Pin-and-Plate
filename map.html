@@ -18,10 +18,21 @@
   <main class="page-shell">
 
 <section class="page-intro"><span class="eyebrow">ALL YOUR FAVOURITE SPOTS</span><h1>The adventure map 🗺️</h1><p>See your saved restaurants and destinations on a live map. Select a pin for details and directions.</p></section>
-<div class="map-controls"><div class="map-legend"><span>📍 Saved places</span><span>💎 Hidden gems</span></div><a class="button button-pink" href="restaurants.html">＋ Add a place</a></div>
+<section class="map-toolbar" aria-label="Map filters">
+  <div class="map-view-switch" role="group" aria-label="Places to display">
+    <button class="map-view-button active" type="button" data-map-view="all" aria-pressed="true">🌍 All discoveries</button>
+    <button class="map-view-button" type="button" data-map-view="saved" aria-pressed="false">♡ My saved places</button>
+  </div>
+  <div class="map-filter-grid">
+    <label>Area<select class="field" id="map-area-filter"><option value="all">All Gauteng</option></select></label>
+    <label>Type<select class="field" id="map-type-filter"><option value="all">All types</option></select></label>
+    <label class="map-search-label">Find a place<input class="field" id="map-search" type="search" placeholder="Search name or suburb…"></label>
+  </div>
+</section>
+<div class="map-controls"><div class="map-legend" aria-label="Map pin legend"><span><i class="map-legend-dot restaurant-dot"></i> Restaurants</span><span><i class="map-legend-dot cafe-dot"></i> Cafés</span><span><i class="map-legend-dot gem-dot"></i> Hidden gems</span><span><i class="map-legend-dot destination-dot"></i> Destinations</span></div><a class="button button-pink" href="restaurants.html">＋ Add a place</a></div>
 <div id="places-map" class="leaflet-map" aria-label="Interactive map of Gauteng places"></div>
-<p class="map-note">Map data © OpenStreetMap contributors. The map and address lookup need an internet connection. Address matches should be checked before travelling.</p>
-<div class="section-heading"><h2>Places in your collection</h2><span id="map-place-count" class="muted small"></span></div><div id="map-place-list" class="map-place-list"></div>
+<p class="map-note">Map data © OpenStreetMap contributors. The map and address lookup need an internet connection. Pins marked approximate may not show the exact entrance. Check the venue's address before travelling.</p>
+<div class="section-heading"><h2 id="map-list-heading">All discoveries</h2><span id="map-place-count" class="muted small" aria-live="polite"></span></div><div id="map-place-list" class="map-place-list"></div>
 
   </main>
   <div id="site-footer"></div>
