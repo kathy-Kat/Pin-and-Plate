@@ -15,6 +15,7 @@ export const starterRestaurants = [
     "cuisine": "South African grill",
     "description": "Open-fire cooking and a stylish rooftop dining experience.",
     "emoji": "🔥",
+    "photo": "https://images.unsplash.com/photo-1466220549276-aef9ce186540?auto=format&fit=crop&w=800&q=70",
     "hidden": false
   },
   {
@@ -32,6 +33,7 @@ export const starterRestaurants = [
     "cuisine": "Café & bar",
     "description": "A plant-filled rooftop café-bar with an urban-jungle feel.",
     "emoji": "🌿",
+    "photo": "https://images.unsplash.com/photo-1600093463592-8e36ae95ef56?auto=format&fit=crop&w=800&q=70",
     "hidden": true
   },
   {
@@ -46,7 +48,8 @@ export const starterRestaurants = [
     ],
     "cuisine": "Grill & bar",
     "description": "A social rooftop deck for outdoor dining and sundowners.",
-    "emoji": "🍹"
+    "emoji": "🍹",
+    "photo": "https://images.unsplash.com/photo-1493246318656-5bfd4cfb29b8?auto=format&fit=crop&w=800&q=70"
   },
   {
     "id": "r4",
@@ -61,7 +64,8 @@ export const starterRestaurants = [
     ],
     "cuisine": "Steakhouse & seafood",
     "description": "An established Pretoria restaurant for a special lunch or dinner.",
-    "emoji": "🥂"
+    "emoji": "🥂",
+    "photo": "https://images.unsplash.com/photo-1706650616334-97875fae8521?auto=format&fit=crop&w=800&q=70"
   },
   {
     "id": "r5",
@@ -76,7 +80,8 @@ export const starterRestaurants = [
     ],
     "cuisine": "Contemporary cuisine",
     "description": "An upmarket dining spot suitable for celebrations and special occasions.",
-    "emoji": "🍽️"
+    "emoji": "🍽️",
+    "photo": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=800&q=70"
   },
   {
     "id": "r6",
@@ -91,7 +96,8 @@ export const starterRestaurants = [
     ],
     "cuisine": "Steakhouse & grill",
     "description": "A well-known Sandton grillhouse in Nelson Mandela Square.",
-    "emoji": "🥩"
+    "emoji": "🥩",
+    "photo": "https://images.unsplash.com/photo-1594041680534-e8c8cdebd659?auto=format&fit=crop&w=800&q=70"
   },
   {
     "id": "r7",
@@ -106,7 +112,8 @@ export const starterRestaurants = [
     ],
     "cuisine": "Grill",
     "description": "Terrace dining with views over Johannesburg.",
-    "emoji": "🌅"
+    "emoji": "🌅",
+    "photo": "https://images.unsplash.com/photo-1648387915505-de301c121a7a?auto=format&fit=crop&w=800&q=70"
   },
   {
     "id": "r8",
@@ -122,6 +129,7 @@ export const starterRestaurants = [
     "cuisine": "Asian",
     "description": "An Asian restaurant in the Keyes Art Mile area.",
     "emoji": "🥢",
+    "photo": "https://images.unsplash.com/photo-1611143669185-af224c5e3252?auto=format&fit=crop&w=800&q=70",
     "hidden": true
   },
   {
@@ -139,6 +147,7 @@ export const starterRestaurants = [
     "cuisine": "Tapas",
     "description": "A shared-plates tapas restaurant in Pretoria's Hazelwood dining strip.",
     "emoji": "🫒",
+    "photo": "https://images.unsplash.com/photo-1656423521731-9665583f100c?auto=format&fit=crop&w=800&q=70",
     "hidden": true
   },
   {
@@ -156,6 +165,7 @@ export const starterRestaurants = [
     "cuisine": "Greek",
     "description": "A Greek restaurant in Pretoria East with a meze-led dining experience.",
     "emoji": "🍋",
+    "photo": "https://images.unsplash.com/photo-1592417817098-8fd3d9eb14a5?auto=format&fit=crop&w=800&q=70",
     "hidden": true
   },
   {
@@ -172,7 +182,8 @@ export const starterRestaurants = [
     ],
     "cuisine": "Café & all-day dining",
     "description": "A café-restaurant for breakfast, brunch, lunch and sweet treats.",
-    "emoji": "☕"
+    "emoji": "☕",
+    "photo": "https://images.unsplash.com/photo-1459789034005-ba29c5783491?auto=format&fit=crop&w=800&q=70"
   },
   {
     "id": "r12",
@@ -190,6 +201,7 @@ export const starterRestaurants = [
     "cuisine": "Sushi, tapas & grill",
     "description": "A garden-inspired rooftop restaurant and cocktail bar.",
     "emoji": "🌺",
+    "photo": "https://images.unsplash.com/photo-1553621042-f6e147245754?auto=format&fit=crop&w=800&q=70",
         "hidden": true
   },
   
@@ -209,6 +221,7 @@ export const starterRestaurants = [
     "cuisine": "Patisserie & tea garden",
     "description": "A pretty tea garden known for its crêpe cakes, latte art and a rose-covered terrace.",
     "emoji": "🌸",
+    "photo": "https://images.unsplash.com/photo-1532509334149-d2130d74253c?auto=format&fit=crop&w=800&q=70",
     "hidden": true
   },
   {
@@ -226,6 +239,7 @@ export const starterRestaurants = [
     "cuisine": "Japanese: sushi, ramen & teppanyaki",
     "description": "Modern Japanese cooking, from sushi and poke bowls to ramen and teriyaki.",
     "emoji": "🍣",
+    "photo": "https://images.unsplash.com/photo-1761314025679-1bc4e2f6f7fe?auto=format&fit=crop&w=800&q=70",
     "hidden": false
   },
   {
@@ -244,6 +258,7 @@ export const starterRestaurants = [
     "priceLevel": "RRR",
     "description": "Greek meze made for sharing, in a white Santorini-style house on the Parkhurst strip.",
     "emoji": "🫒",
+    "photo": "https://images.unsplash.com/photo-1603360946369-dc9bb6258143?auto=format&fit=crop&w=800&q=70",
     "hidden": false
   },
   {
@@ -261,6 +276,7 @@ export const starterRestaurants = [
     "cuisine": "Farm-style breakfast & lunch",
     "description": "A Cape Dutch-style venue set in a rose garden, with farm-style breakfasts and lunches.",
     "emoji": "🌹",
+    "photo": "https://images.unsplash.com/photo-1643856557143-09189e523fd6?auto=format&fit=crop&w=800&q=70",
     "hidden": false
   },
   {
@@ -277,6 +293,7 @@ export const starterRestaurants = [
     "cuisine": "Specialty coffee & bakery",
     "description": "A warehouse-sized roastery café with its own glass-walled bakery and serious baristas.",
     "emoji": "☕",
+    "photo": "https://images.unsplash.com/photo-1497636577773-f1231844b336?auto=format&fit=crop&w=800&q=70",
     "hidden": false
   },
   {
@@ -294,6 +311,7 @@ export const starterRestaurants = [
     "cuisine": "Asian market, ramen & gimbap",
     "description": "An Asian grocery where you can build your own ramen bowl or grab gimbap and snacks.",
     "emoji": "🍜",
+    "photo": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=800&q=70",
     "hidden": true
   },
   {
@@ -311,6 +329,7 @@ export const starterRestaurants = [
     "cuisine": "Garden café & pizza bar",
     "description": "A shady garden café inside a plant nursery, with homemade food, cakes and pizza.",
     "emoji": "🌳",
+    "photo": "https://images.unsplash.com/photo-1622880833523-7cf1c0bd4296?auto=format&fit=crop&w=800&q=70",
     "hidden": true
   },
   // ---- Suggested additions (added Dec 2026) ----
@@ -330,6 +349,7 @@ export const starterRestaurants = [
     "priceLevel": "RR",
     "description": "A glamorous mid-century-style all-day spot for brunch, small plates and wine.",
     "emoji": "🍸",
+    "photo": "https://images.unsplash.com/photo-1572116469696-31de0f17cc34?auto=format&fit=crop&w=800&q=70",
     "hidden": false
   },
   {
@@ -348,6 +368,7 @@ export const starterRestaurants = [
     "priceLevel": "RR",
     "description": "A bush-bistro with wide views over the Cradle of Humankind, lovely at sunset.",
     "emoji": "🌄",
+    "photo": "https://images.unsplash.com/photo-1633634558059-3c9c10f33fce?auto=format&fit=crop&w=800&q=70",
     "hidden": false
   },
   {
@@ -365,6 +386,7 @@ export const starterRestaurants = [
     "cuisine": "Dinner & live jazz",
     "description": "Joburg's much-loved basement jazz club, now reopened at Steyn City, with dinner and live music.",
     "emoji": "🎷",
+    "photo": "https://images.unsplash.com/photo-1415201364774-f6f0bb35f28f?auto=format&fit=crop&w=800&q=70",
     "hidden": false
   }
 ];
