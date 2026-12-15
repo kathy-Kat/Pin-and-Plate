@@ -15,7 +15,7 @@ export const starterRestaurants = [
     "cuisine": "South African grill",
     "description": "Open-fire cooking and a stylish rooftop dining experience.",
     "emoji": "🔥",
-    "photo": "https://images.unsplash.com/photo-1466220549276-aef9ce186540?auto=format&fit=crop&w=800&q=70",
+    "photo": "https://images.unsplash.com/photo-1774946480409-645ab291d541?auto=format&fit=crop&w=800&q=70",
     "hidden": false
   },
   {
@@ -97,7 +97,7 @@ export const starterRestaurants = [
     "cuisine": "Steakhouse & grill",
     "description": "A well-known Sandton grillhouse in Nelson Mandela Square.",
     "emoji": "🥩",
-    "photo": "https://images.unsplash.com/photo-1594041680534-e8c8cdebd659?auto=format&fit=crop&w=800&q=70"
+    "photo": "https://images.unsplash.com/photo-1761138785048-9dae4abb0a0c?auto=format&fit=crop&w=800&q=70"
   },
   {
     "id": "r7",
@@ -113,7 +113,7 @@ export const starterRestaurants = [
     "cuisine": "Grill",
     "description": "Terrace dining with views over Johannesburg.",
     "emoji": "🌅",
-    "photo": "https://images.unsplash.com/photo-1648387915505-de301c121a7a?auto=format&fit=crop&w=800&q=70"
+    "photo": "https://images.unsplash.com/photo-1659100777438-abf898a1c47c?auto=format&fit=crop&w=800&q=70"
   },
   {
     "id": "r8",
@@ -239,7 +239,7 @@ export const starterRestaurants = [
     "cuisine": "Japanese: sushi, ramen & teppanyaki",
     "description": "Modern Japanese cooking, from sushi and poke bowls to ramen and teriyaki.",
     "emoji": "🍣",
-    "photo": "https://images.unsplash.com/photo-1761314025679-1bc4e2f6f7fe?auto=format&fit=crop&w=800&q=70",
+    "photo": "https://images.unsplash.com/photo-1751638583436-80d9885ce226?auto=format&fit=crop&w=800&q=70",
     "hidden": false
   },
   {
@@ -386,7 +386,7 @@ export const starterRestaurants = [
     "cuisine": "Dinner & live jazz",
     "description": "Joburg's much-loved basement jazz club, now reopened at Steyn City, with dinner and live music.",
     "emoji": "🎷",
-    "photo": "https://images.unsplash.com/photo-1415201364774-f6f0bb35f28f?auto=format&fit=crop&w=800&q=70",
+    "photo": "https://images.unsplash.com/photo-1511192336575-5a79af67a629?auto=format&fit=crop&w=800&q=70",
     "hidden": false
   }
 ];
