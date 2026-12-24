@@ -84,9 +84,11 @@ export function fillPriceSelect(select,list,keep=select.value){
 
 // ---------- Templates ----------
 // The neutral placeholder always sits underneath, so a missing or broken photo never leaves a gap.
+// Stock photos are labelled wherever they stand in for a named place. A real photo removes the label.
+export const isStock=p=>p.stock===true||/images\.unsplash\.com/.test(p.photo||p.image||'');
 export function media(p,cls='',eager=false){
   const photo=p.photo||p.image;
-  return `<div class="media ${cls}">${mark()}${photo?`<img src="${esc(photo)}" alt="" ${eager?'':'loading="lazy"'} decoding="async" onerror="this.remove()">`:''}</div>`;
+  return `<div class="media ${cls}">${mark()}${photo?`<img src="${esc(photo)}" alt="" ${eager?'':'loading="lazy"'} decoding="async" onerror="this.remove()">${isStock(p)?'<span class="stock-label">Stock<span> photo</span></span>':''}`:''}</div>`;
 }
 export const price=p=>p.priceLevel?`<span class="price" title="Price guide: ${esc(PRICE_LEVELS[p.priceLevel]||p.priceLevel)}">${esc(p.priceLevel)}</span>`:'';
 export const categoryLine=p=>(p.category||[]).filter(c=>c!=='Hidden Gems').map(categoryLabel).join(', ')||(isDestination(p)?'My destination':isGem(p)?'Hidden Gems':'');

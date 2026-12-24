@@ -1,5 +1,5 @@
 // Page set-up: header, footer, backup, and the code for each page. The map page is in map.js.
-import {$,$$,esc,icon,mark,link,cleanHref,cleanLinks,placeUrl,mapsUrl,isWebLink,places,restaurantPlaces,findPlace,isMine,isDestination,isGem,filterPlaces,inArea,areaOptions,fillAreaSelect,fillPriceSelect,categoryLabel,categoryLine,media,price,card,saveButton,emptyState,plural,toast,confirmClick,initSaving,refreshSaveButtons,removeWithUndo,listChanged,suggest,surprise,CATEGORIES,PRICE_LEVELS} from './ui.js';
+import {$,$$,esc,icon,mark,link,cleanHref,cleanLinks,placeUrl,mapsUrl,isWebLink,places,restaurantPlaces,findPlace,isMine,isDestination,isGem,filterPlaces,inArea,areaOptions,fillAreaSelect,fillPriceSelect,categoryLabel,categoryLine,isStock,media,price,card,saveButton,emptyState,plural,toast,confirmClick,initSaving,refreshSaveButtons,removeWithUndo,listChanged,suggest,surprise,CATEGORIES,PRICE_LEVELS} from './ui.js';
 import {getCustom,getSaved,getVisited,getTasks,getJournal,saveCustom,saveSaved,saveTasks,saveJournal,toggleVisited,deletePlace,isSaved,getPlaceNotes,setPlaceNote,getVisitDetails,saveVisitDetails} from './storage.js';
 
 const page=document.body.dataset.page;
@@ -45,7 +45,7 @@ function shell(){
     <nav aria-label="Footer"><h2>Discover</h2>${nav.map(([,href,label])=>`<a href="${href}">${label}</a>`).join('')}</nav>
     <nav aria-label="Categories"><h2>Categories</h2>${CATEGORIES.map(c=>`<a href="${esc(c.id==='Hidden Gems'?'hidden-gems.html':link('restaurants.html',{category:c.id}))}">${esc(c.label)}</a>`).join('')}</nav>
     <div><h2>Your data</h2><p>Your list, notes and journal are stored in this browser only.</p><button type="button" class="text-button" id="export-data">Download my backup</button><button type="button" class="text-button" id="import-data-button">Restore a backup</button><input id="import-data" type="file" accept="application/json,.json" hidden></div>
-    </div><div class="wrap footer-base"><p>&copy;&#xFE0E; ${new Date().getFullYear()} Pin &amp; Plate. All rights reserved.</p><p>Please confirm hours, prices and bookings with each venue.</p><p>Website designed by <a href="https://cathymaps.co.za/" target="_blank" rel="noopener">CathyMaps</a></p></div></footer>`;
+    </div><div class="wrap footer-base"><p class="footer-note">Photos marked "Stock photo", and the photos on the homepage banner and category cards, are for illustration only and may not show the actual venue, food or view. Please confirm hours, prices and bookings with each venue.</p><p>&copy;&#xFE0E; ${new Date().getFullYear()} Pin &amp; Plate. All rights reserved.</p><p>Website designed by <a href="https://cathymaps.co.za/" target="_blank" rel="noopener">CathyMaps</a></p></div></footer>`;
 
   const menu=$('#menu-toggle'),navEl=$('#main-nav'),finder=$('#search-toggle'),panel=$('#header-search-panel');
   const setMenu=open=>{navEl.classList.toggle('open',open);menu.setAttribute('aria-expanded',String(open));menu.setAttribute('aria-label',open?'Close navigation':'Open navigation');menu.innerHTML=icon(open?'close':'menu')};
@@ -155,11 +155,11 @@ async function place(){
   const id=new URLSearchParams(location.search).get('id'),p=findPlace(id),root=$('#place');
   if(!p){root.innerHTML=emptyState('We could not find that place','It may have been removed, or it was added in a different browser.',`<a class="button button-primary" href="${cleanHref('restaurants.html')}">Explore Places</a>`);return}
   document.title=`${p.name} | Pin & Plate`;$('meta[name="description"]').content=`${p.name}, ${p.area||'Gauteng'}. ${p.description||''}`;
-  const cats=(p.category||[]).filter(Boolean),stock=/images\.unsplash\.com/.test(p.photo||'');
+  const cats=(p.category||[]).filter(Boolean);
   const {createMap,coordsOf,distance,distanceText,geocode}=await import('./map-core.js');
   root.innerHTML=`<nav class="breadcrumb" aria-label="Breadcrumb"><a href="${cleanHref('restaurants.html')}">Explore</a>${p.area&&!isDestination(p)?`<a href="${esc(link('restaurants.html',{area:p.area}))}">${esc(p.area)}</a>`:''}<span aria-current="page">${esc(p.name)}</span></nav>
     ${new URLSearchParams(location.search).has('surprise')?`<div class="surprise-bar"><p><strong>How about this one?</strong> We picked it for you.</p><button type="button" class="button button-secondary" data-surprise>Pick Another</button></div>`:''}<div class="place-layout"><div>
-      <figure class="place-photo">${media(p,'',true)}${stock?'<figcaption>Illustrative photo. Photography of this venue is still to come.</figcaption>':''}</figure>
+      <figure class="place-photo">${media(p,'',true)}${isStock(p)?'<figcaption>Stock photo, for illustration only. It may not show the actual venue, food or view.</figcaption>':''}</figure>
       <p class="card-category"><span>${esc(categoryLine(p))}</span>${price(p)}</p><h1>${esc(p.name)}</h1>
       <p class="place-meta">${esc(p.area||'Gauteng')}${p.cuisine?`, ${esc(p.cuisine)}`:''}</p><p class="place-description">${esc(p.description||'')}</p>
       <div class="button-row">${saveButton(p,{primary:true})}<a class="button button-secondary" href="${esc(link('map.html',{place:p.id}))}">View on Map</a><a class="button button-secondary" href="${esc(mapsUrl(p))}" target="_blank" rel="noopener">Get Directions</a></div>

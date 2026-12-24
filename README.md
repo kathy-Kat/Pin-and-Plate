@@ -25,7 +25,7 @@ There is no build step. Replace the files in the GitHub repository connected to 
 ## Update the content
 Everything is in `js/data.js`.
 - **Listings:** copy an existing entry and give it a new `id`. Do not reuse or change old ids, because saved lists refer to them.
-- **Photos:** set `"photo"` to an image URL or a file such as `"assets/images/marble.jpg"`. Use landscape images at least 1200px wide. They are cropped to fit automatically. Listings that still use an Unsplash image show an "Illustrative photo" note on their page; it disappears once the photo is replaced.
+- **Photos:** set `"photo"` to an image URL or a file such as `"assets/images/marble.jpg"`. Use landscape images at least 1200px wide. They are cropped to fit automatically. Listings that use an Unsplash image are labelled "Stock photo" everywhere the picture appears, and the label disappears once the photo is replaced. If you save a stock picture into `assets/images` yourself, add `"stock": true` to that listing to keep the label.
 - **Homepage snapshots:** change the image addresses in the `hero-plates` block of `index.html`. Food photographed from above works best.
 - **Prices:** add `"priceLevel": "R"`, `"RR"`, `"RRR"` or `"RRRR"`. Only add levels you have checked.
 - **Pins:** `"approx": true` marks a pin that is near the place but not exact. Right-click the spot in Google Maps, copy the numbers into `lat` and `lng`, then remove the `approx` line.
