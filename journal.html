@@ -1,26 +1,30 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-ZA">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Pin &amp; Plate — discover restaurants and hidden gems around Gauteng, build your bucket list and save your memories.">
-  <link rel="icon" href="assets/images/pin-logo.svg" type="image/svg+xml"><title>My little journal | Pin &amp; Plate</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <title>Journal | Pin &amp; Plate</title>
+  <meta name="description" content="Keep notes, dates and photos from your outings.">
+  <meta name="theme-color" content="#FFFDF6">
+  <meta name="format-detection" content="telephone=no,address=no,date=no,email=no">
+  <meta property="og:title" content="Journal | Pin &amp; Plate">
+  <meta property="og:description" content="Keep notes, dates and photos from your outings.">
+  <link rel="icon" href="assets/images/pin-logo.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/fredoka.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/responsive.css">
-  <link rel="stylesheet" href="css/themes.css">
-  <script>try{var t=localStorage.getItem("tpp_theme");if(t)document.documentElement.dataset.skin=t}catch(e){}</script>
 </head>
 <body data-page="journal">
+  <a class="skip-link" href="#main">Skip to content</a>
   <div id="site-header"></div>
-  <main class="page-shell">
-
-<section class="page-intro"><span class="eyebrow">SAVE THE GOOD STUFF</span><h1>My little travel journal 📷</h1><p>Keep the stories, dates and little details that make each adventure yours.</p></section>
-<section class="journal-compose"><span class="eyebrow">SAVE A MEMORY</span><h2>What did you get up to?</h2><form id="journal-form" class="stack-form"><label>Where did you go?<input class="field" name="place" required placeholder="Place or destination"></label><label>When?<input class="field" type="date" name="date"></label><label>Your memory<textarea class="field" name="note" rows="4" placeholder="What did you love? What did you eat? Would you go again?"></textarea></label><label>Choose a photo (optional)<input class="field" type="file" name="photoFile" accept="image/*"></label><img id="journal-photo-preview" class="journal-photo-preview" alt="Selected photo preview" hidden><label>Or paste a photo URL<input class="field" name="photo" type="url" placeholder="https://…"></label><div class="journal-form-actions"><button class="button button-pink" type="submit">Save this memory ♡</button><button class="button button-light" type="button" id="journal-cancel-edit" hidden>Cancel editing</button></div><p class="form-hint">Photos are resized before being saved in this browser. They are not uploaded to an online account.</p></form></section>
-<div class="section-heading"><h2>Memory lane</h2></div><div id="journal-entries" class="journal-grid"></div>
-
+  <main id="main">
+    <header class="page-intro wrap"><h1>Journal</h1><p class="lead">The good meals deserve more than a blurry photo. Write them down.</p></header>
+    <nav class="wrap list-tabs" id="list-tabs" aria-label="My List sections"></nav>
+    <div class="wrap journal-layout">
+      <section class="panel" aria-labelledby="compose-title"><h2 id="compose-title">Write an entry</h2><form id="journal-form" class="stack-form"><label class="field-label">Where did you go?<input class="field" name="place" required></label><label class="field-label">When?<input class="field" type="date" name="date"></label><label class="field-label">Notes<textarea class="field" name="note" rows="4" placeholder="What did you eat? Would you go again?"></textarea></label><label class="field-label">Photo (optional)<input class="field" type="file" name="photoFile" accept="image/*"></label><img id="journal-photo-preview" class="journal-preview" alt="Selected photo preview" hidden><label class="field-label">Or a photo URL<input class="field" name="photo" type="url" placeholder="https://"></label><div class="button-row"><button class="button button-primary" type="submit">Save Entry</button><button class="button button-quiet" type="button" id="journal-cancel-edit" hidden>Cancel</button></div><p class="small muted">Photos are resized and stored in this browser. They are not uploaded anywhere.</p></form></section>
+      <section aria-labelledby="entries-title"><h2 id="entries-title" class="visually-hidden">Entries</h2><div id="journal-entries" class="journal-grid"></div></section>
+    </div>
   </main>
   <div id="site-footer"></div>
   <div id="toast" class="toast" role="status" aria-live="polite"></div>

@@ -1,39 +1,59 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-ZA">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Pin &amp; Plate — discover restaurants and hidden gems around Gauteng, build your bucket list and save your memories.">
-  <link rel="icon" href="assets/images/pin-logo.svg" type="image/svg+xml"><title>Discover places | Pin &amp; Plate</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <title>Explore places | Pin &amp; Plate</title>
+  <meta name="description" content="Search and filter restaurants, cafés and destinations across Gauteng by location, category and price.">
+  <meta name="theme-color" content="#FFFDF6">
+  <meta name="format-detection" content="telephone=no,address=no,date=no,email=no">
+  <meta property="og:title" content="Explore places | Pin &amp; Plate">
+  <meta property="og:description" content="Search and filter restaurants, cafés and destinations across Gauteng by location, category and price.">
+  <link rel="icon" href="assets/images/pin-logo.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/fredoka.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/responsive.css">
-  <link rel="stylesheet" href="css/themes.css">
-  <script>try{var t=localStorage.getItem("tpp_theme");if(t)document.documentElement.dataset.skin=t}catch(e){}</script>
 </head>
 <body data-page="restaurants">
+  <a class="skip-link" href="#main">Skip to content</a>
   <div id="site-header"></div>
-  <main class="page-shell">
-
-<section class="page-intro"><span class="eyebrow">THE GAUTENG FOODIE GUIDE</span><h1>Find your next favourite 🍓</h1><p>Cute cafés, rooftop views, hidden gems and memorable meals around Gauteng.</p></section>
-<section class="toolbar"><div class="filter-row"><input id="restaurant-search" class="field" aria-label="Search" placeholder="Search by name, cuisine or area..."><select id="area-filter" class="field" aria-label="Area"><option value="">All Gauteng areas</option></select><select id="category-filter" class="field" aria-label="Collection"><option value="">All collections</option><option>Hidden Gems</option><option>Rooftop Dining</option><option>Fine Dining</option><option>Café & Brunch</option><option>Outdoor Dining</option><option>Unique Experiences</option><option>Casual Dining</option></select><select id="sort-filter" class="field" aria-label="Sort restaurants"><option value="featured">Featured first</option><option value="az">Name: A to Z</option><option value="hidden">Hidden gems first</option></select></div><button class="button button-pink" id="open-add-form">＋ Add a place</button></section>
-<section class="collection-banner"><div><span class="eyebrow">THE SPECIAL COLLECTION</span><h2>💎 Hidden Gems</h2><p>Little discoveries, lovely settings and places worth adding to your list.</p></div><a class="button button-light" href="restaurants.html?category=Hidden%20Gems">Explore gems →</a></section>
-<div class="section-heading"><h2 id="restaurant-results-title">Gauteng restaurant guide</h2><span class="muted small" id="restaurant-count"></span></div>
-<div id="restaurant-grid" class="restaurant-grid restaurant-grid-wide" aria-live="polite"></div>
-<div class="modal-backdrop" id="details-modal" hidden><div class="modal details-modal" role="dialog" aria-modal="true" aria-labelledby="details-dialog-title"><button type="button" class="modal-close" id="close-details" aria-label="Close details">×</button><div id="details-content"></div></div></div>
-<div class="modal-backdrop" id="add-modal" hidden><div class="modal" role="dialog" aria-modal="true" aria-labelledby="add-dialog-title"><button type="button" class="modal-close" id="close-add-form" aria-label="Close">×</button><span class="eyebrow">ADD A NEW DISCOVERY</span><h2 id="add-dialog-title">Found somewhere lovely?</h2><form id="add-restaurant-form" class="stack-form">
-<label>Place name<input name="name" required class="field" placeholder="e.g. A little café"></label>
-<label>Address or Google Maps link<input name="address" required class="field" placeholder="Street, suburb, city or Maps link"></label>
-<label>Area<input name="area" class="field" placeholder="e.g. Rosebank"></label>
-<label>Cuisine<input name="cuisine" class="field" placeholder="e.g. Italian, Korean, café"></label>
-<label>Price guide (optional)<select name="priceLevel" class="field"><option value="">Not specified</option><option value="R">R · Budget-friendly</option><option value="RR">RR · Moderate</option><option value="RRR">RRR · Premium</option><option value="RRRR">RRRR · Luxury</option></select></label>
-<label>Photo URL (optional)<input name="photo" type="url" class="field" placeholder="https://..."><small class="muted">Use a direct image link. You can add photos later too.</small></label>
-<label>Collection<select name="category" class="field"><option>Hidden Gems</option><option>Rooftop Dining</option><option>Fine Dining</option><option>Café & Brunch</option><option>Outdoor Dining</option><option>Unique Experiences</option><option>Casual Dining</option></select></label>
-<label>Why do you want to go?<textarea name="description" class="field" rows="3" placeholder="Add a note..."></textarea></label>
-<button type="submit" class="button button-pink button-full">Save to my places ♡</button></form></div></div>
-
+  <main id="main">
+    <header class="page-intro wrap"><h1>What are you hungry for?</h1><p class="lead">Search by craving, by suburb or by the kind of day you are having. Or let us pick.</p><button type="button" class="button button-primary" data-surprise>Surprise Me</button></header>
+    <section class="wrap explore-tools" aria-label="Search and filters">
+      <div class="explore-search-row">
+        <form id="explore-search" class="search-bar" role="search"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg><input id="restaurant-search" type="search" aria-label="Search places" placeholder="Search by name, cuisine or location"></form>
+        <button type="button" class="button button-secondary filter-toggle" id="filter-toggle" aria-expanded="false" aria-controls="explore-filters"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 5H3M12 19H3M14 3v4M16 17v4M21 12h-9M21 19h-5M21 5h-7M8 10v4M8 12H3"/></svg>Filters <span class="count"></span></button>
+      </div>
+      <div id="category-filter" class="chips" role="group" aria-label="Category"></div>
+      <div id="explore-filters" class="filters">
+        <label class="field-label">Location<select id="area-filter" class="field"></select></label>
+        <label class="field-label">Price guide<select id="price-filter" class="field"></select></label>
+        <label class="field-label">Sort by<select id="sort-filter" class="field"><option value="featured">Featured</option><option value="az">Name, A to Z</option><option value="area">Location, A to Z</option><option value="hidden">Hidden gems first</option></select></label>
+      </div>
+      <p id="price-hint" class="small muted" hidden></p>
+    </section>
+    <section class="wrap" aria-labelledby="restaurant-results-title">
+      <div class="results-heading"><div><h2 id="restaurant-results-title">All places</h2><p id="restaurant-count" class="muted" aria-live="polite"></p></div>
+        <div class="button-row"><button type="button" class="button button-quiet" id="clear-filters" hidden>Clear Filters</button><a class="button button-secondary" id="results-on-map" href="map.html">View on Map</a><button type="button" class="button button-secondary" id="open-add-form">Add a Place</button></div></div>
+      <div id="restaurant-grid" class="card-grid"></div>
+      <div class="show-more"><button type="button" class="button button-secondary" id="show-more" hidden>Show More</button></div>
+    </section>
+    <dialog class="modal" id="add-modal" aria-labelledby="add-dialog-title">
+      <div class="modal-head"><h2 id="add-dialog-title">Add a place</h2><button type="button" class="icon-button" id="close-add-form" aria-label="Close"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button></div>
+      <p class="muted">Places you add are saved in this browser and go straight onto My List.</p>
+      <form id="add-restaurant-form" class="stack-form">
+        <label class="field-label">Place name<input name="name" required class="field"></label>
+        <label class="field-label">Address or Google Maps link<input name="address" required class="field" placeholder="Street, suburb and city"></label>
+        <div class="field-pair"><label class="field-label">Area<input name="area" class="field" placeholder="For example, Rosebank"></label>
+        <label class="field-label">Cuisine<input name="cuisine" class="field" placeholder="For example, Italian"></label></div>
+        <div class="field-pair"><label class="field-label">Category<select name="category" class="field"><option>Hidden Gems</option><option value="Rooftop Dining">Rooftops</option><option>Fine Dining</option><option value="Café &amp; Brunch">Cafés &amp; Brunch</option><option>Outdoor Dining</option><option>Unique Experiences</option><option>Casual Dining</option></select></label>
+        <label class="field-label">Price guide (optional)<select name="priceLevel" class="field"><option value="">Not specified</option><option value="R">R (Budget-friendly)</option><option value="RR">RR (Moderate)</option><option value="RRR">RRR (Premium)</option><option value="RRRR">RRRR (Luxury)</option></select></label></div>
+        <label class="field-label">Photo URL (optional)<input name="photo" type="url" class="field" placeholder="https://"></label>
+        <label class="field-label">Why do you want to go?<textarea name="description" class="field" rows="3"></textarea></label>
+        <button type="submit" class="button button-primary">Save Place</button>
+      </form>
+    </dialog>
   </main>
   <div id="site-footer"></div>
   <div id="toast" class="toast" role="status" aria-live="polite"></div>

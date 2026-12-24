@@ -1,39 +1,45 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-ZA">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Pin &amp; Plate — discover restaurants and hidden gems around Gauteng, build your bucket list and save your memories.">
-  <link rel="icon" href="assets/images/pin-logo.svg" type="image/svg+xml"><title>The adventure map | Pin &amp; Plate</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <title>Gauteng restaurant map | Pin &amp; Plate</title>
+  <meta name="description" content="Explore restaurants, cafés and destinations across Gauteng on an interactive map. Filter by category and location, and save places to your list.">
+  <meta name="theme-color" content="#FFFDF6">
+  <meta name="format-detection" content="telephone=no,address=no,date=no,email=no">
+  <meta property="og:title" content="Gauteng restaurant map | Pin &amp; Plate">
+  <meta property="og:description" content="Explore restaurants, cafés and destinations across Gauteng on an interactive map. Filter by category and location, and save places to your list.">
+  <link rel="icon" href="assets/images/pin-logo.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/fredoka.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/responsive.css">
-  <link rel="stylesheet" href="css/themes.css">
-  <script>try{var t=localStorage.getItem("tpp_theme");if(t)document.documentElement.dataset.skin=t}catch(e){}</script>
 </head>
 <body data-page="map">
+  <a class="skip-link" href="#main">Skip to content</a>
   <div id="site-header"></div>
-  <main class="page-shell">
-
-<section class="page-intro"><span class="eyebrow">ALL YOUR FAVOURITE SPOTS</span><h1>The adventure map 🗺️</h1><p>See your saved restaurants and destinations on a live map. Select a pin for details and directions.</p></section>
-<section class="map-toolbar" aria-label="Map filters">
-  <div class="map-view-switch" role="group" aria-label="Places to display">
-    <button class="map-view-button active" type="button" data-map-view="all" aria-pressed="true">🌍 All discoveries</button>
-    <button class="map-view-button" type="button" data-map-view="saved" aria-pressed="false">♡ My saved places</button>
-  </div>
-  <div class="map-filter-grid">
-    <label>Area<select class="field" id="map-area-filter"><option value="all">All Gauteng</option></select></label>
-    <label>Type<select class="field" id="map-type-filter"><option value="all">All types</option></select></label>
-    <label class="map-search-label">Find a place<input class="field" id="map-search" type="search" placeholder="Search name or suburb…"></label>
-  </div>
-</section>
-<div class="map-controls"><div class="map-legend" aria-label="Map pin legend"><span><i class="map-legend-dot restaurant-dot"></i> Restaurants</span><span><i class="map-legend-dot cafe-dot"></i> Cafés</span><span><i class="map-legend-dot gem-dot"></i> Hidden gems</span><span><i class="map-legend-dot destination-dot"></i> Destinations</span></div><a class="button button-pink" href="restaurants.html">＋ Add a place</a></div>
-<div id="places-map" class="leaflet-map" aria-label="Interactive map of Gauteng places"></div>
-<p class="map-note">Map data © OpenStreetMap contributors. The map and address lookup need an internet connection. Pins marked approximate may not show the exact entrance. Check the venue's address before travelling.</p>
-<div class="section-heading"><h2 id="map-list-heading">All discoveries</h2><span id="map-place-count" class="muted small" aria-live="polite"></span></div><div id="map-place-list" class="map-place-list"></div>
-
+  <main id="main" class="map-main">
+    <div class="map-app" data-pane="map">
+      <section class="map-panel" aria-label="Places">
+        <div class="map-panel-tools">
+          <h1>Explore Gauteng</h1>
+          <div class="segmented" role="group" aria-label="Places to display"><button type="button" data-map-view="all" aria-pressed="true">All places</button><button type="button" data-map-view="saved" aria-pressed="false">My saved places</button></div>
+          <div class="explore-search-row"><form id="map-search-form" class="search-bar" role="search"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg><input id="map-search" type="search" aria-label="Search by restaurant or location" placeholder="Restaurant or location"></form>
+          <button type="button" class="button button-secondary button-icon filter-toggle" id="map-filter-toggle" aria-label="Filters" aria-expanded="false" aria-controls="map-filters"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 5H3M12 19H3M14 3v4M16 17v4M21 12h-9M21 19h-5M21 5h-7M8 10v4M8 12H3"/></svg><span class="count"></span></button></div>
+          <div id="map-filters" class="filters"><label class="field-label">Location<select id="map-area-filter" class="field"></select></label><label class="field-label">Price guide<select id="map-price-filter" class="field"></select></label></div>
+          <div class="pane-switch segmented" role="group" aria-label="View"><button type="button" data-pane-button="map" aria-pressed="true">Map</button><button type="button" data-pane-button="list" aria-pressed="false">List (<span data-list-count></span>)</button></div>
+        </div>
+        <div class="map-results-bar"><p id="map-place-count" aria-live="polite"></p><button type="button" class="text-button" id="map-clear" hidden>Clear filters</button><a class="text-link" id="map-to-listings" href="restaurants.html"><span>View as listings</span></a><label class="check small"><input type="checkbox" id="map-in-view">Only list places in the visible map area</label></div>
+        <div id="map-place-list" class="map-place-list"></div>
+      </section>
+      <section class="map-stage" aria-label="Map">
+        <div id="map-categories" class="chips map-chips" role="group" aria-label="Category"></div>
+        <div id="places-map" class="map-canvas" role="region" aria-label="Interactive map of Gauteng restaurants"></div>
+        <button type="button" class="button button-secondary near-me" id="map-near-me"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h3M19 12h3M12 2v3M12 19v3"/><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="3"/></svg>Near Me</button>
+        <div id="map-card" class="map-card" hidden></div>
+        <ul class="map-legend" aria-label="Pin colours"><li class="legend-place">Restaurant</li><li class="legend-gem">Hidden gem</li><li class="legend-destination">My destination</li></ul>
+      </section>
+    </div>
   </main>
   <div id="site-footer"></div>
   <div id="toast" class="toast" role="status" aria-live="polite"></div>

@@ -1,29 +1,37 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-ZA">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Pin &amp; Plate — discover restaurants and hidden gems around Gauteng, build your bucket list and save your memories.">
-  <link rel="icon" href="assets/images/pin-logo.svg" type="image/svg+xml"><title>My bucket list | Pin &amp; Plate</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <title>My Saved Places | Pin &amp; Plate</title>
+  <meta name="description" content="Your saved restaurants and destinations, with notes and visits, ready for your next outing.">
+  <meta name="theme-color" content="#FFFDF6">
+  <meta name="format-detection" content="telephone=no,address=no,date=no,email=no">
+  <meta property="og:title" content="My Saved Places | Pin &amp; Plate">
+  <meta property="og:description" content="Your saved restaurants and destinations, with notes and visits, ready for your next outing.">
+  <link rel="icon" href="assets/images/pin-logo.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/fredoka.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/responsive.css">
-  <link rel="stylesheet" href="css/themes.css">
-  <script>try{var t=localStorage.getItem("tpp_theme");if(t)document.documentElement.dataset.skin=t}catch(e){}</script>
 </head>
 <body data-page="bucket-list">
+  <a class="skip-link" href="#main">Skip to content</a>
   <div id="site-header"></div>
-  <main class="page-shell">
-
-<section class="page-intro"><span class="eyebrow">A LITTLE LIST OF BIG PLANS</span><h1>My bucket list ✨</h1><p>All the places you want to experience, one little tick at a time.</p></section>
-<div class="bucket-summary"><div><strong id="bucket-total">0</strong><span>Saved places</span></div><div><strong id="bucket-done">0</strong><span>Completed</span></div><div><strong id="bucket-percent">0%</strong><span>Adventures complete</span></div></div>
-<div class="progress-line progress-large"><span id="bucket-progress"></span></div>
-<div class="toolbar"><div class="filter-row"><select id="bucket-filter" class="field"><option value="all">Everything</option><option value="todo">Still to visit</option><option value="done">Completed</option></select></div><a class="button button-pink" href="restaurants.html">Discover places ＋</a></div>
-<div id="bucket-list-items" class="bucket-list-items"></div>
-<section class="add-destination-panel"><span class="eyebrow">YOUR LIST, YOUR RULES</span><h2>Add a destination</h2><p>It can be a restaurant, a picnic spot, a weekend away or anywhere you dream of visiting.</p><form id="add-destination-form" class="inline-form"><input class="field" name="name" required placeholder="Where do you want to go?"><input class="field" name="area" placeholder="Town or area"><button type="submit" class="button button-dark">＋ Add to list</button></form></section>
-
+  <main id="main">
+    <header class="page-intro wrap"><h1>My Saved Places</h1><p class="lead">Every place you are hungry to try, in one list. Tick them off as you eat your way through.</p></header>
+    <nav class="wrap list-tabs" id="list-tabs" aria-label="My List sections"></nav>
+    <div class="wrap">
+      <div id="bucket-summary" class="summary" hidden><dl><div><dt>Saved</dt><dd id="bucket-total">0</dd></div><div><dt>To visit</dt><dd id="bucket-todo">0</dd></div><div><dt>Visited</dt><dd id="bucket-done">0</dd></div></dl><div class="progress" role="progressbar" aria-label="Places visited" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span id="bucket-progress"></span></div></div>
+      <div id="bucket-tools" class="list-tools" hidden><div class="segmented" role="group" aria-label="Show"><button type="button" data-status="all">All</button><button type="button" data-status="todo">To visit</button><button type="button" data-status="done">Visited</button></div>
+        <label class="field-label field-inline">Sort by<select id="bucket-sort" class="field"><option value="recent">Recently saved</option><option value="az">Name, A to Z</option><option value="area">Location</option></select></label>
+        <div class="button-row"><a class="button button-primary" href="map.html?view=saved">View My List on Map</a><a class="button button-secondary" href="restaurants.html">Explore Places</a></div></div>
+      <div id="bucket-list-items"></div>
+      <div class="list-extras">
+        <section class="panel" aria-labelledby="destination-title"><h2 id="destination-title">Add a destination</h2><p>Somewhere that is not in the guide: a picnic spot, a market, a weekend away.</p><form id="add-destination-form" class="stack-form"><div class="field-pair"><label class="field-label">Place<input class="field" name="name" required></label><label class="field-label">Town or area<input class="field" name="area"></label></div><button type="submit" class="button button-secondary">Add to My List</button></form></section>
+        <section class="panel" aria-labelledby="ideas-title"><div class="panel-head"><h2 id="ideas-title">Outing ideas</h2><span class="small muted" id="outing-progress" aria-live="polite"></span></div><ul id="outing-ideas" class="ideas"></ul></section>
+      </div>
+    </div>
   </main>
   <div id="site-footer"></div>
   <div id="toast" class="toast" role="status" aria-live="polite"></div>

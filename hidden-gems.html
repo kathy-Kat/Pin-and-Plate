@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en-ZA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hidden Gems | Pin &amp; Plate</title>
+  <meta name="description" content="A collection of lesser-known restaurants, garden cafés and local spots across Gauteng.">
+  <meta name="theme-color" content="#FFFDF6">
+  <meta name="format-detection" content="telephone=no,address=no,date=no,email=no">
+  <meta property="og:title" content="Hidden Gems | Pin &amp; Plate">
+  <meta property="og:description" content="A collection of lesser-known restaurants, garden cafés and local spots across Gauteng.">
+  <link rel="icon" href="assets/images/pin-logo.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/fredoka.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="hidden-gems">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="site-header"></div>
+  <main id="main" class="gems-page">
+    <div class="wrap">
+      <header class="page-intro gems-intro"><h1>Hidden Gems</h1><p class="lead">A garden café inside a plant nursery. A grocery store where you build your own ramen. Lesser-known places across Gauteng that are worth going out of your way for.</p></header>
+      <div class="gems-tools"><p id="gems-count" aria-live="polite"></p><label class="field-label field-inline">Location<select id="gems-area" class="field"></select></label><a class="button button-secondary" id="gems-map" href="map.html">View on Map</a></div>
+      <div id="gems-lead"></div>
+      <div id="gems-grid" class="card-grid"></div>
+    </div>
+  </main>
+  <div id="site-footer"></div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

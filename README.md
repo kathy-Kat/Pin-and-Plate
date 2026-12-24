@@ -1,69 +1,56 @@
-# Pin & Plate ♡
+# Pin & Plate
 
-A playful, responsive Gauteng restaurant and personal adventure bucket-list website. <br>
+A restaurant discovery guide for Gauteng: find a place, see it on the map, and save it to your own list.
 Live site: https://pinandplate.netlify.app/
 
-### Preview
-<img width="1255" height="833" alt="image" src="https://github.com/user-attachments/assets/1c00d09d-156e-43f6-b8f7-279e57669df5" />
-<br>
-
 ## Pages
-- `index.html` — homepage and featured discoveries
-- `restaurants.html` — Gauteng restaurant directory, search, area/category filters, sorting, Hidden Gems and add-place form
-  - Restaurant cards include a details view, category tags, optional price guide and Google Maps directions.
-  - When adding your own place, you can optionally include cuisine, a price guide and a direct photo URL.
-- `map.html` — interactive Leaflet/OpenStreetMap map with all-discovery and saved-place views, area/type filters, search, category-coloured markers, place pop-ups and Google Maps directions
-- `bucket-list.html` — save places, add destinations, mark visits and keep a personal note on each saved place
-- `visited.html` — completed adventures with visit dates, personal star ratings and reviews
-- `journal.html` — create, edit and delete memory entries, with photo uploads or image URLs
-- Every page includes downloadable JSON backup and restore controls in the footer, plus improved keyboard and mobile-navigation support
+- `index.html`: homepage with search, categories, featured places, a live map, Hidden Gems and saved places
+- `restaurants.html`: Explore. Search, category, location and price filters, sorting, and an "Add a Place" form
+- `place.html?id=r1`: details for one place, with its map, directions, notes and nearby places
+- `categories.html`: every category with sample places
+- `hidden-gems.html`: the Hidden Gems collection
+- `map.html`: full interactive map with a matching results list
+- `bucket-list.html`: My List. Saved places, notes, visited ticks, personal destinations and outing ideas
+- `visited.html`: visit dates, personal ratings and reviews
+- `journal.html`: personal entries with photos
+
+Filters are kept in the address bar (for example `map.html?area=Rosebank&category=Fine+Dining`), so a view can be bookmarked or shared.
 
 ## Run locally
-1. Extract the folder.
-2. Open it in Visual Studio Code.
-3. Install the VS Code extension **Live Server**.
-4. Right-click `index.html` and select **Open with Live Server**.
-5. Do not open the HTML file directly using `file://`; the project uses JavaScript modules.
+The project uses JavaScript modules, so it does not work by double-clicking the HTML file. In Visual Studio Code, install the **Live Server** extension, right-click `index.html` and choose **Open with Live Server**.
 
 ## Deploy to Netlify
-1. Upload the contents of this folder to a GitHub repository.
-2. In Netlify select **Add new site → Import an existing project**.
-3. Connect GitHub and select the repository.
-4. Leave the build command blank and use `.` as the publish directory.
-5. Deploy.
+There is no build step. Replace the files in the GitHub repository connected to Netlify (build command blank, publish directory `.`), or drag the folder onto the site's **Deploys** page.
 
-This is a static site; no build step is required.
+## Update the content
+Everything is in `js/data.js`.
+- **Listings:** copy an existing entry and give it a new `id`. Do not reuse or change old ids, because saved lists refer to them.
+- **Photos:** set `"photo"` to an image URL or a file such as `"assets/images/marble.jpg"`. Use landscape images at least 1200px wide. They are cropped to fit automatically. Listings that still use an Unsplash image show an "Illustrative photo" note on their page; it disappears once the photo is replaced.
+- **Homepage snapshots:** change the image addresses in the `hero-plates` block of `index.html`. Food photographed from above works best.
+- **Prices:** add `"priceLevel": "R"`, `"RR"`, `"RRR"` or `"RRRR"`. Only add levels you have checked.
+- **Pins:** `"approx": true` marks a pin that is near the place but not exact. Right-click the spot in Google Maps, copy the numbers into `lat` and `lng`, then remove the `approx` line.
+- **Categories:** names, descriptions and card colours are in `CATEGORIES` at the top of the file. `"plate"` is the id of the listing whose photo appears on the card.
+
+The footer credit and the outing ideas are in `js/app.js`. Colours, fonts and spacing are at the top of `css/style.css`.
 
 ## Data and map notes
-- Your saved places, visited ticks, bucket-list notes, visit dates/ratings/reviews and journal entries use browser `localStorage`. They remain in that browser/device and do not automatically sync between devices. Use **Download my backup** in the footer to save a JSON copy. **Restore backup** replaces the personal data currently stored in that browser, so download a current backup first if you want to keep it.
-- Journal photos selected from your device are resized in the browser and saved locally in `localStorage`; they are not uploaded to a server. The JSON backup can include these image data, so it may be a fairly large file. Large photos may still reach the browser storage limit, so use reasonably sized images. Clearing browser site data can erase this information.
-- The map uses Leaflet, OpenStreetMap map tiles and the public Nominatim geocoder. It requires internet access. Starter places with coordinates appear immediately; custom places without coordinates are looked up one at a time and their coordinates are cached in that browser to reduce repeat lookups. Address lookups are deliberately paced to respect the public service; do not repeatedly refresh or use it for high-traffic production. The map supports all discoveries or saved places, area/type filters, text search and category-coloured markers.
-- The starter restaurant directory is an editable seed list, not a live restaurant feed. Venue details, locations, categories and operating status can change. Verify addresses, opening hours and bookings with each venue before visiting.
-- Each starter place has `lat`/`lng` so its pin appears instantly. Places marked `"approx": true` are close but not exact: check them on Google Maps (right-click the spot, copy the numbers) and update them.
-- Places you add yourself can be deleted from their card (Discover/Visited), and destinations with the × on My List. Journal entries have Edit and Delete actions. Destructive actions ask "Sure?" first.
-- To add curated listings, edit `js/data.js`. You can also add places from the website.
-- Starter listings do not yet include verified venue photographs or price guides. These fields are optional; do not add guessed prices or photos that misrepresent a venue. For your own listings, add a direct image URL and an optional price guide in the Add a place form.
-- To change the footer credit, edit `Catherine Maponya` in `js/app.js`.
+- Saved places, notes, visits, reviews and journal entries are stored in the visitor's own browser (`localStorage`). They do not sync between devices. The footer has backup and restore. Storage names are unchanged from the first version, so existing lists and backups still work.
+- Journal photos are resized and stored in the browser. They are not uploaded.
+- "Near Me" asks for the visitor's location only when pressed, and does not store it.
+- Map images come from OpenStreetMap, and addresses without coordinates are looked up with Nominatim, one at a time. Both are free public services meant for light use. If the site gets busy, move to a paid map provider.
+- Listings are edited by hand, not a live feed. Check addresses, hours and operating status with each venue.
 
 ## Structure
 ```text
-pin-and-plate/
-├── index.html
-├── restaurants.html
-├── map.html
-├── bucket-list.html
-├── visited.html
-├── journal.html
-├── css/
-│   ├── style.css
-│   ├── responsive.css
-│   └── themes.css
-├── js/
-│   ├── app.js
-│   ├── data.js
-│   ├── map.js
-│   └── storage.js
-├── assets/
-│   └── images/
-└── README.md
+css/style.css        design system and components
+css/responsive.css   laptop, tablet and phone layouts
+js/data.js           categories and listings
+js/storage.js        saved places, notes, visits, journal
+js/ui.js             icons, cards, search, filters, save buttons, messages
+js/app.js            header, footer and each page
+js/map-core.js       shared map engine
+js/map.js            full map page
+assets/fonts/        DM Sans and Fredoka (SIL Open Font Licence)
+assets/vendor/       Leaflet 1.9.4 (BSD 2-Clause)
 ```
+Icons are from Lucide (ISC licence).

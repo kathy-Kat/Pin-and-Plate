@@ -1,25 +1,27 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-ZA">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Pin &amp; Plate — discover restaurants and hidden gems around Gauteng, build your bucket list and save your memories.">
-  <link rel="icon" href="assets/images/pin-logo.svg" type="image/svg+xml"><title>Been there, loved that! | Pin &amp; Plate</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <title>Visited places | Pin &amp; Plate</title>
+  <meta name="description" content="The places you have been to, with your own dates, ratings and reviews.">
+  <meta name="theme-color" content="#FFFDF6">
+  <meta name="format-detection" content="telephone=no,address=no,date=no,email=no">
+  <meta property="og:title" content="Visited places | Pin &amp; Plate">
+  <meta property="og:description" content="The places you have been to, with your own dates, ratings and reviews.">
+  <link rel="icon" href="assets/images/pin-logo.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/fredoka.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/responsive.css">
-  <link rel="stylesheet" href="css/themes.css">
-  <script>try{var t=localStorage.getItem("tpp_theme");if(t)document.documentElement.dataset.skin=t}catch(e){}</script>
 </head>
 <body data-page="visited">
+  <a class="skip-link" href="#main">Skip to content</a>
   <div id="site-header"></div>
-  <main class="page-shell">
-
-<section class="page-intro"><span class="eyebrow">MEMORIES MADE</span><h1>Been there, loved that! 🏆</h1><p>A little collection of places you've explored and memories you've made.</p></section>
-<div class="bucket-summary"><div><strong id="visited-count">0</strong><span>Places visited</span></div><div><strong id="visited-restaurants">0</strong><span>Restaurants tried</span></div></div><div id="visited-grid" class="restaurant-grid restaurant-grid-wide"></div>
-
+  <main id="main">
+    <header class="page-intro wrap"><h1>Visited places</h1><p class="lead">Been there, ate that. Rate it while you still remember the dessert.</p></header>
+    <nav class="wrap list-tabs" id="list-tabs" aria-label="My List sections"></nav>
+    <div class="wrap"><div class="summary" id="visited-summary" hidden><dl><div><dt>Places visited</dt><dd id="visited-count">0</dd></div><div><dt>Restaurants</dt><dd id="visited-restaurants">0</dd></div></dl></div><div id="visited-grid" class="visit-grid"></div></div>
   </main>
   <div id="site-footer"></div>
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
