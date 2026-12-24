@@ -45,7 +45,7 @@ function shell(){
     <nav aria-label="Footer"><h2>Discover</h2>${nav.map(([,href,label])=>`<a href="${href}">${label}</a>`).join('')}</nav>
     <nav aria-label="Categories"><h2>Categories</h2>${CATEGORIES.map(c=>`<a href="${esc(c.id==='Hidden Gems'?'hidden-gems.html':link('restaurants.html',{category:c.id}))}">${esc(c.label)}</a>`).join('')}</nav>
     <div><h2>Your data</h2><p>Your list, notes and journal are stored in this browser only.</p><button type="button" class="text-button" id="export-data">Download my backup</button><button type="button" class="text-button" id="import-data-button">Restore a backup</button><input id="import-data" type="file" accept="application/json,.json" hidden></div>
-    </div><div class="wrap footer-base"><span>Copyright ${new Date().getFullYear()} CathyMaps</span><span>Please confirm hours, prices and bookings with each venue.</span></div></footer>`;
+    </div><div class="wrap footer-base"><p>&copy;&#xFE0E; ${new Date().getFullYear()} Pin &amp; Plate. All rights reserved.</p><p>Please confirm hours, prices and bookings with each venue.</p><p>Website designed by <a href="https://cathymaps.co.za/" target="_blank" rel="noopener">CathyMaps</a></p></div></footer>`;
 
   const menu=$('#menu-toggle'),navEl=$('#main-nav'),finder=$('#search-toggle'),panel=$('#header-search-panel');
   const setMenu=open=>{navEl.classList.toggle('open',open);menu.setAttribute('aria-expanded',String(open));menu.setAttribute('aria-label',open?'Close navigation':'Open navigation');menu.innerHTML=icon(open?'close':'menu')};

@@ -273,7 +273,7 @@ export const starterRestaurants = [
     ],
     "cuisine": "Farm-style breakfast & lunch",
     "description": "A Cape Dutch-style venue set in a rose garden, with farm-style breakfasts and lunches.",
-    "photo": "https://images.unsplash.com/photo-1643856557143-09189e523fd6?auto=format&fit=crop&w=800&q=70",
+    "photo": "assets/images/buitengeluk.jpg",
     "hidden": false
   },
   {

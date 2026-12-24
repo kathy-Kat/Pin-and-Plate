@@ -144,7 +144,8 @@ input[type=search]::-webkit-search-decoration{-webkit-appearance:none}
 .site-footer nav a{display:block;width:fit-content;padding:5px 0}
 .site-footer nav a:hover{color:var(--surface);text-decoration:underline;text-underline-offset:4px}
 .site-footer .text-button{display:block;color:var(--on-dark-link)}
-.footer-base{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 24px;padding-block:20px 28px;border-top:1px solid var(--dark-line);font-size:.875rem;color:var(--on-dark)}
+.footer-base{display:flex;align-items:center;flex-wrap:wrap;justify-content:space-between;gap:6px 24px;padding-block:20px 28px;border-top:1px solid var(--dark-line);font-size:.875rem;color:var(--on-dark)}
+.footer-base a{color:var(--on-dark-link);font-weight:600;text-decoration:underline;text-underline-offset:4px;display:inline-block;padding-block:4px}
 
 /* 5 Media and cards. Every image sits in .media: fixed ratio, neutral placeholder underneath, photo covers it. */
 .media{position:relative;display:grid;place-items:center;overflow:hidden;aspect-ratio:4/3;background:var(--placeholder)}
