@@ -54,3 +54,8 @@ assets/fonts/        DM Sans and Fredoka (SIL Open Font Licence)
 assets/vendor/       Leaflet 1.9.4 (BSD 2-Clause)
 ```
 Icons are from Lucide (ISC licence).
+
+## Copyright
+© 2026 Catherine Maponya. All rights reserved. Please don't copy or reuse without permission.
+
+This does not cover third-party material, which keeps its own licence: Leaflet, the DM Sans and Fredoka fonts, Lucide icons, OpenStreetMap map data and Unsplash photos.
